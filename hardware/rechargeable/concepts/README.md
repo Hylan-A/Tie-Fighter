@@ -29,3 +29,11 @@ Selected battery: Adafruit 1578 protected 500mAh LiPo, approximately 36 x 29 x 4
 Approved concept saved December 28, 2026. Each black cockpit window section has two nested narrow perimeter slots, backlit with diffuse red light. The gray outer rim and radial window grid remain solid and unchanged. Short aligned solid bridges interrupt both slots and connect the black center and intermediate strip to the surrounding material. Most of each window remains opaque black.
 
 The second slot was discussed as approximately 1–2mm inward from the first, where window size permits. Exact slot widths, spacing, bridge dimensions, cavity depth and LED/diffuser placement remain subject to a small print test and final CAD checks. This illustration records the approved appearance; it is not a modified STL or a dimensionally verified design.
+
+## Approved recessed green cannon lights
+
+![Upright green LEDs behind lower cannon openings](TIE-Advanced-Upright-Green-Cannon-LED-Concept.png)
+
+Approved concept saved December 28, 2026, including Hylan's correction: mount each LED and its small carrier upright so the emitting face points directly along the cannon opening, rather than upward from the cavity floor. The two cannons belong **below the front cockpit window** in the ship's normal orientation. Target a modest 10–15% increase in barrel/housing diameter, retaining the general appearance and mounting positions. Approximately 1mm centered light apertures are a starting target, with green LEDs hidden nearby inside the cockpit. Final optical alignment, nose shape, walls and clearances require CAD and print tests.
+
+The illustration is approximate and does not represent a completed STL modification. See [measured original cannon diameters](../cannon-diameters.md) for actual source-mesh sizes.
