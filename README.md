@@ -2,17 +2,21 @@
 
 Lighting electronics for a 3-D printed TIE Advanced model.
 
-## Current bench design - Rev B
+## Current design — Rev C-P0, KiCad 10 draft
 
-- [Schematic, pin connections, bench procedure and BOM (PDF)](Tech49-TIE-Lighting-RevB-Schematic-and-BOM.pdf)
-- [Parts list with DigiKey links (CSV)](Tech49-TIE-Lighting-RevB-BOM.csv)
-- [Semiconductor datasheets and original source links](datasheets/README.md)
-- [Original assembly and separate STL model parts](models/original)
+- [Download complete KiCad draft ZIP](Tech49-TIE-KiCad-Preliminary.zip)
+- [Project instructions, pin map and wiring](hardware/README.md)
+- [Controller schematic PDF](hardware/controller/Tech49-TIE-Lighting-Schematic.pdf)
+- [Battery-board schematic PDF](hardware/battery/Tech49-TIE-Battery-Schematic.pdf)
+- [Bench wiring update PDF](hardware/Tech49-TIE-Lighting-RevC-Bench-Update.pdf)
+- [Updated bench BOM](hardware/Tech49-TIE-Lighting-RevC-Bench-BOM.csv) and [PCB draft BOM](hardware/Tech49-TIE-Lighting-RevC-PCB-BOM.csv)
+- [Semiconductor reference collection](datasheets/README.md)
+- [Original STL model files](models/original)
 
-Rev B uses a PIC16F18313-I/SN, four transistor drivers, twelve wing LEDs in three synchronized front-to-back groups, paired green cannon bursts, and steady red engine/cockpit lighting. Yellow (590 nm) is the starting wing color; white remains an optional bench choice.
+PIC16F18313-I/SN controls three wing chase groups, paired green cannons and a shared PWM channel for the two red engine LEDs. Cockpit red remains steady. **17 LEDs total, no extra engine LEDs.** Two separate boards: controller and series coin-cell holders, linked with two wires.
 
-This is a proposed bench circuit, not a hardware-validated product. Firmware, the editable KiCad schematic and PCB, final mechanical dimensions, and modified model STLs remain pending. Check brightness, timing and coin-cell performance before finalizing the board and print cavities.
+Both schematics pass ERC. The controller PCB is a placed, unrouted draft; the battery PCB is routed and passes DRC, subject to actual-holder fit verification. Mechanical fit and firmware remain pending. No board is released for fabrication.
 
-## Earlier revision
+## Historical references
 
-[Rev A schematic and BOM](Tech49-TIE-Lighting-RevA-Schematic-and-BOM.pdf) and [Rev A CSV](Tech49-TIE-Lighting-RevA-BOM.csv) are preserved for reference. They use the original six-pin controller and two wing strobes and should not be used for new Rev B wiring.
+[Rev B bench PDF](Tech49-TIE-Lighting-RevB-Schematic-and-BOM.pdf) and [Rev B BOM](Tech49-TIE-Lighting-RevB-BOM.csv) predate the engine PWM change. [Rev A PDF](Tech49-TIE-Lighting-RevA-Schematic-and-BOM.pdf) and [Rev A BOM](Tech49-TIE-Lighting-RevA-BOM.csv) use the earlier six-pin PIC. Use Rev C-P0 for new work.

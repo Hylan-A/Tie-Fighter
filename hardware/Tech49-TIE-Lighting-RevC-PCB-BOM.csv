@@ -1,0 +1,56 @@
+References,Quantity,Value_or_MPN,Footprint,Location,Notes
+J2,1,BATTERY INPUT,Tech49:WirePair,controller,
+J3,1,EXTERNAL SWITCH,Tech49:WirePair,controller,
+SW1,1,ON/OFF (offboard),,offboard,
+D1,1,BAT54LT1G,Package_TO_SOT_SMD:SOT-23,controller,"PCB substitution for axial bench 1N5817; pins 1 A, 3 K, 2 NC. Manufacturer datasheet linked in README."
+U2,1,MCP1703AT-3302E/CB,Package_TO_SOT_SMD:SOT-23,controller,"Pins 1 GND, 2 OUT, 3 IN. Generic SOT-23 footprint matches this ordered variant."
+JP1,1,FIT SHUNT,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,controller,
+C1,1,1uF 25V,Capacitor_SMD:C_0805_2012Metric,controller,
+C2,1,1uF 10V,Capacitor_SMD:C_0805_2012Metric,controller,
+C3,1,100nF,Capacitor_SMD:C_0805_2012Metric,controller,
+C4,1,47uF 35V (bench stock),Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,controller,"Rubycon 35YXJ47M5X11 bench part retained; 5 mm diameter, 11 mm tall. Review height before cavity design."
+U1,1,PIC16F18313-I/SN,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,controller,
+"R28, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R20, R21, R22, R23, R29",18,10k,Resistor_SMD:R_0805_2012Metric,controller,0805 values specified; exact procurement MPN pending. Use axial lab-stock equivalents for bench.
+J1,1,ICSP / PICkit Basic,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,controller,
+"R1, R2",2,6.8k,Resistor_SMD:R_0805_2012Metric,controller,0805 values specified; exact procurement MPN pending. Use axial lab-stock equivalents for bench.
+J101,1,LED1 pads,Tech49:WirePair,controller,
+LED1,1,ENGINE 1 RED,,offboard,
+J102,1,LED2 pads,Tech49:WirePair,controller,
+LED2,1,ENGINE 2 RED,,offboard,
+R5,1,22k,Resistor_SMD:R_0805_2012Metric,controller,0805 values specified; exact procurement MPN pending. Use axial lab-stock equivalents for bench.
+J105,1,LED5 pads,Tech49:WirePair,controller,
+LED5,1,COCKPIT RED,,offboard,
+J106,1,LED6 pads,Tech49:WirePair,controller,
+LED6,1,FRONT LT YELLOW,,offboard,
+J107,1,LED7 pads,Tech49:WirePair,controller,
+LED7,1,FRONT LB YELLOW,,offboard,
+J108,1,LED8 pads,Tech49:WirePair,controller,
+LED8,1,FRONT RT YELLOW,,offboard,
+J109,1,LED9 pads,Tech49:WirePair,controller,
+LED9,1,FRONT RB YELLOW,,offboard,
+J110,1,LED10 pads,Tech49:WirePair,controller,
+LED10,1,MIDDLE LT YELLOW,,offboard,
+J111,1,LED11 pads,Tech49:WirePair,controller,
+LED11,1,MIDDLE LB YELLOW,,offboard,
+J112,1,LED12 pads,Tech49:WirePair,controller,
+LED12,1,MIDDLE RT YELLOW,,offboard,
+J113,1,LED13 pads,Tech49:WirePair,controller,
+LED13,1,MIDDLE RB YELLOW,,offboard,
+J114,1,LED14 pads,Tech49:WirePair,controller,
+LED14,1,REAR LT YELLOW,,offboard,
+J115,1,LED15 pads,Tech49:WirePair,controller,
+LED15,1,REAR LB YELLOW,,offboard,
+J116,1,LED16 pads,Tech49:WirePair,controller,
+LED16,1,REAR RT YELLOW,,offboard,
+J117,1,LED17 pads,Tech49:WirePair,controller,
+LED17,1,REAR RB YELLOW,,offboard,
+"R18, R19",2,3.3k,Resistor_SMD:R_0805_2012Metric,controller,0805 values specified; exact procurement MPN pending. Use axial lab-stock equivalents for bench.
+J118,1,LED18 pads,Tech49:WirePair,controller,
+LED18,1,CANNON 1 GREEN,,offboard,
+J119,1,LED19 pads,Tech49:WirePair,controller,
+LED19,1,CANNON 2 GREEN,,offboard,
+"Q1, Q2, Q3, Q4, Q5",5,MMBT3904,Package_TO_SOT_SMD:SOT-23,controller,
+"R24, R25, R26, R27, R30",5,100k,Resistor_SMD:R_0805_2012Metric,controller,0805 values specified; exact procurement MPN pending. Use axial lab-stock equivalents for bench.
+"BT1, BT2",2,BC2032-E2,Tech49:BC2032-E2,battery board,"Two separate CR2032 holders, series. Footprint requires actual-part fit verification."
+Battery J1,1,Power wire pads,Tech49:WirePair,battery board,Connect pin 1 BAT+ and pin 2 GND to controller J2.
+Cells,2,CR2032 primary,,holders,Matched fresh cells; not rechargeable LIR2032.
