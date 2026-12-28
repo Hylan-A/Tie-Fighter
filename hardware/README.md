@@ -1,3 +1,5 @@
+> Historical coin-cell design. The current rechargeable projects are in [rechargeable/README.md](rechargeable/README.md).
+
 # TIE lighting: Rev C-P1 KiCad 10 draft
 
 This revision implements the agreed **17 LEDs** with one red LED per engine. Both engine LEDs use one transistor channel and PWM: dim glow -> brighter -> dim glow. No extra engine LEDs, larger PIC, crystal or standalone flasher is added. The new Q5, R29 and R30 are needed to switch the original engine pair under PIC control. LED3/4 and R3/4 are intentionally absent to preserve existing reference numbers.

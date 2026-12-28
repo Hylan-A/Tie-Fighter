@@ -24,4 +24,4 @@ Recorded December 28, 2026. Selected direction: replace the two CR2032 cells wit
 - Charger requires power-path management so the lighting load is separate from battery charge termination.
 - Manual switch turns the lighting load off while USB charging remains available.
 
-The Rev C coin-cell power circuitry is historical for this new direction. The rechargeable power section and component values are being revised; do not substitute this battery into the old coin-cell wiring without that revision. The suggested charger in the shopping-cart sidebar has not been selected for this design.
+The Rev C coin-cell power circuitry is historical for this new direction. The rechargeable draft is now available in [rechargeable/README.md](rechargeable/README.md); do not substitute this battery into the old coin-cell wiring without that revision. The suggested charger in the shopping-cart sidebar has not been selected for this design.

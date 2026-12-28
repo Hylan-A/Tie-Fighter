@@ -19,3 +19,10 @@ Datasheets for the TIE Fighter lighting project. Downloaded December 28, 2026. M
 The 2N3904 family document explicitly lists the 2N3904BU ordering code. MCC packaging/finish suffixes are covered by its ordering information. The Venkel white LED datasheet uses the base part number CTL0805FWH1T; the BOM ordering code includes the cut-tape suffix -CT.
 
 Optional white and yellow wing LED datasheets are both included. Final wing color, current settings and quantities will be established in the revised design. Passive components, batteries, switches, holders and connectors are outside this datasheet collection.
+
+## Rechargeable Rev D additions
+
+- [BQ25185-SLUSF65B.pdf](BQ25185-SLUSF65B.pdf) — [TI source](https://www.ti.com/lit/ds/symlink/bq25185.pdf), charger and power-path IC U201.
+- [TPS61099-SLVSD88M.pdf](TPS61099-SLVSD88M.pdf) — [TI source](https://www.ti.com/lit/ds/symlink/tps61099.pdf), boost IC U202.
+
+Both copies were downloaded December 28, 2026. See the [rechargeable design](../hardware/rechargeable/README.md) for selected variants, pin assignments and preliminary status.

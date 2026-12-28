@@ -1,22 +1,23 @@
-# Tech 49 Lab - TIE Fighter Lighting Kit
+# Tech 49 Lab — TIE Fighter Lighting Kit
 
-Lighting electronics for a 3-D printed TIE Advanced model.
+## Current design: rechargeable Rev D-P0 / KiCad 10
 
-## Current design — Rev C-P1, KiCad 10 draft
+Protected **Adafruit 1578, 500mAh LiPo** in the cockpit; **30 x 25mm PIC controller** in the left rear bay; **25 x 20mm USB-C charger/power board** in the right rear bay. USB powers the desk display and charges the pack; unplugging transfers the lights to battery. The manual lighting switch leaves USB charging available.
 
-- [Download complete KiCad draft ZIP](Tech49-TIE-KiCad-Preliminary.zip)
-- [Project instructions, pin map and wiring](hardware/README.md)
-- [Controller schematic PDF](hardware/controller/Tech49-TIE-Lighting-Schematic.pdf)
-- [Battery-board schematic PDF](hardware/battery/Tech49-TIE-Battery-Schematic.pdf)
-- [Bench wiring update PDF](hardware/Tech49-TIE-Lighting-RevC-Bench-Update.pdf)
-- [Updated bench BOM](hardware/Tech49-TIE-Lighting-RevC-Bench-BOM.csv) and [PCB draft BOM](hardware/Tech49-TIE-Lighting-RevC-PCB-BOM.csv)
-- [Semiconductor reference collection](datasheets/README.md)
-- [Original STL model files](models/original)
+- [Download the rechargeable KiCad ZIP](Tech49-TIE-Rechargeable-RevD-Preliminary.zip)
+- [Design instructions and complete wiring](hardware/rechargeable/README.md)
+- [Combined review PDF: notes, schematics and placements](hardware/rechargeable/Tech49-TIE-Rechargeable-RevD-Review.pdf)
+- [Controller schematic PDF](hardware/rechargeable/controller/Tech49-TIE-Lighting-Schematic.pdf)
+- [USB power schematic PDF](hardware/rechargeable/power/Tech49-TIE-USB-Power-Schematic.pdf)
+- [Combined draft BOM](hardware/rechargeable/Tech49-TIE-Rechargeable-RevD-BOM.csv)
+- [Selected battery product/cart links](hardware/purchasing.md)
+- [Semiconductor references](datasheets/README.md)
+- [Original STL files](models/original)
 
-PIC16F18313-I/SN controls three wing chase groups, paired green cannons and a shared PWM channel for the two red engine LEDs. Cockpit red remains steady. **17 LEDs total, no extra engine LEDs.** Two separate boards: controller and series coin-cell holders, linked with two wires.
+**Open the projects under `hardware/rechargeable/controller` and `hardware/rechargeable/power`.** Both schematics pass ERC. Both boards are compact, unrouted placement drafts with zero schematic-parity mismatches; routing, mechanical fit and bench validation remain required. No fabrication-ready Gerbers or modified STLs are included.
 
-The controller schematic now has three pages with connected wires: power/PIC, wing drivers, and lighting effects. The battery schematic shows the wired series-cell circuit. Both schematics pass ERC. The controller PCB is a placed, unrouted draft; the battery PCB is routed and passes DRC, subject to actual-holder fit verification. Mechanical fit and firmware remain pending. No board is released for fabrication.
+PIC16F18313, five driver channels and 17 LEDs are retained: two red engines fade together, cockpit red is steady, twelve yellow wing lights chase in three stages, two green cannons burst together. Bluetooth and solar remain future options.
 
-## Historical references
+## Historical coin-cell design
 
-[Rev B bench PDF](Tech49-TIE-Lighting-RevB-Schematic-and-BOM.pdf) and [Rev B BOM](Tech49-TIE-Lighting-RevB-BOM.csv) predate the engine PWM change. [Rev A PDF](Tech49-TIE-Lighting-RevA-Schematic-and-BOM.pdf) and [Rev A BOM](Tech49-TIE-Lighting-RevA-BOM.csv) use the earlier six-pin PIC. Use the Rev C-P1 KiCad projects for new work.
+[Rev C-P1 KiCad projects and documentation](hardware/README.md) and [original KiCad ZIP](Tech49-TIE-KiCad-Preliminary.zip) use two series CR2032 cells and precede the rechargeable supply. Do not mix their power wiring/resistor values with Rev D. Rev A/B PDFs and BOMs remain in the root for reference.

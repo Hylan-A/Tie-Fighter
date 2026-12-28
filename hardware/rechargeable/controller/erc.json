@@ -1,0 +1,46 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-28T13:49:48",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/91eddbf4-0572-4873-b560-f8ed8242cf36",
+            "violations": []
+        },
+        {
+            "path": "/WING CHASE/",
+            "uuid_path": "/91eddbf4-0572-4873-b560-f8ed8242cf36/3fd379aa-9c60-45f3-ac79-7f63f4357c7c",
+            "violations": []
+        },
+        {
+            "path": "/LIGHTING EFFECTS/",
+            "uuid_path": "/91eddbf4-0572-4873-b560-f8ed8242cf36/c8460df8-0702-495c-8016-982e37aaa642",
+            "violations": []
+        }
+    ],
+    "source": "Tech49-TIE-Lighting.kicad_sch"
+}

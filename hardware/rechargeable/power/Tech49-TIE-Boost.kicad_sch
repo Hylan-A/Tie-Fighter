@@ -1,0 +1,813 @@
+(kicad_sch(version 20250114)(generator "eeschema")(generator_version "10.0")(uuid "1afc0e37-a69c-43f4-b054-955624209f4b")(paper "A3")(title_block(title "Switched 5V boost supply for lighting controller")(date "2026-12-28")(rev "D-P0")(company "Tech 49 Lab")(comment 1 "Rechargeable prototype; not fabrication released"))(lib_symbols(symbol "Tech49:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Tech49:L"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "L"
+			(at -1.27 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L"
+			(at 1.905 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "inductor choke coil reactor magnetic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "L_0_1"
+			(arc
+				(start 0 2.54)
+				(mid 0.6323 1.905)
+				(end 0 1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 1.27)
+				(mid 0.6323 0.635)
+				(end 0 0)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 0)
+				(mid 0.6323 -0.635)
+				(end 0 -1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 -1.27)
+				(mid 0.6323 -1.905)
+				(end 0 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "L_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Tech49:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Tech49:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Tech49:TPS61099DRV"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -5.08 7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPS61099DRV"
+			(at 0 7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+			(at 1.27 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/TPS61099"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Boost Converter, 0.7-5.5V Input Voltage, 1A Switch Current, Adjustable 1.8-5.5V Output Voltage, WSON-6"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "Step-Up DC-DC Converter"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "WSON*1EP*2x2mm*P0.65mm*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TPS61099DRV_0_1"
+			(rectangle
+				(start -5.08 6.35)
+				(end 5.08 -2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TPS61099DRV_1_1"
+			(pin power_in line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 7.62 2.54 180)
+				(length 2.54)
+				(name "VOUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "FB"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 7.62 5.08 180)
+				(length 2.54)
+				(name "SW"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -7.62 5.08 0)
+				(length 2.54)
+				(name "VI"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))(text "TPS61099 / REGULATED 5V OUTPUT / SWITCHED INPUT FROM SYS"(at 25.40000 25.40000 0)(effects(font(size 1.7 1.7))(justify left))(uuid "b9e069e7-364f-43c6-a080-54b714b23612"))(hierarchical_label "SYS_SW"(shape passive)(at 31.75000 76.20000 0)(effects(font(size 1.27 1.27))(justify left))(uuid "051343b5-c33c-480a-8b3d-303ea42ca5ac"))(wire(pts(xy 31.75000 76.20000)(xy 114.30000 76.20000))(stroke(width 0)(type default))(uuid "5594f1ad-1d6b-4de7-b0c2-b0d43b858ade"))(symbol(lib_id "Tech49:TPS61099DRV")(at 152.40000 114.30000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "43ff9a78-ea18-4dae-b549-6dc5b159d360")(property "Reference" "U202" (at 152.40000 100.33000 0)(effects(font(size 1.27 1.27))))(property "Value" "TPS61099DRVR" (at 152.40000 128.27000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm" (at 152.40000 114.30000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 152.40000 114.30000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "9341ad56-3ad7-4a45-abe3-b8b3f2135968"))(pin "2"(uuid "5cb7d4d7-a92e-4398-9f95-dd5c442c0909"))(pin "3"(uuid "9b4153e3-8038-4966-ae6e-2105be4a9372"))(pin "4"(uuid "abbd9edd-c00b-4206-ac54-3190f852a9b3"))(pin "5"(uuid "4a060fca-13e0-4c5b-b2d3-380043d8feb9"))(pin "6"(uuid "555b34b4-f350-44b4-ba57-ef227fcb391b"))(pin "7"(uuid "e8f7c335-044e-4504-9e7b-63c3c8195802"))(instances(project "Tech49-TIE-USB-Power"(path "/054b43cf-b80c-4f77-9a12-52ed27af80a4/1afc0e37-a69c-43f4-b054-955624209f4b"(reference "U202")(unit 1)))))(symbol(lib_id "Tech49:L")(at 152.40000 76.20000 90)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "dfe2f3ef-aed3-4bea-a2d5-a0c41269c99f")(property "Reference" "L201" (at 152.40000 67.31000 90)(effects(font(size 1.27 1.27))))(property "Value" "2.2uH / 74404024022" (at 152.40000 72.39000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "Inductor_SMD:L_1008_2520Metric" (at 152.40000 76.20000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 152.40000 76.20000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "ef1e8c42-7372-40f7-b8ab-7c670036ef20"))(pin "2"(uuid "6e427792-7603-4828-9398-1b34a3692b8d"))(instances(project "Tech49-TIE-USB-Power"(path "/054b43cf-b80c-4f77-9a12-52ed27af80a4/1afc0e37-a69c-43f4-b054-955624209f4b"(reference "L201")(unit 1)))))(wire(pts(xy 114.30000 76.20000)(xy 148.59000 76.20000))(stroke(width 0)(type default))(uuid "f3a33e07-954d-4c06-853b-6a3de830c960"))(wire(pts(xy 156.21000 76.20000)(xy 190.50000 76.20000))(stroke(width 0)(type default))(uuid "26d65afc-7f8b-4a20-8d27-83eadee6422c"))(wire(pts(xy 190.50000 76.20000)(xy 190.50000 109.22000))(stroke(width 0)(type default))(uuid "8b159c6a-732d-44a6-aeb1-8c79017651e9"))(wire(pts(xy 190.50000 109.22000)(xy 160.02000 109.22000))(stroke(width 0)(type default))(uuid "840da404-18be-44e9-8f22-523d53bbbfba"))(wire(pts(xy 114.30000 76.20000)(xy 114.30000 109.22000))(stroke(width 0)(type default))(uuid "1c061a62-54c6-4e43-9c83-92b39bf7a2be"))(wire(pts(xy 114.30000 109.22000)(xy 144.78000 109.22000))(stroke(width 0)(type default))(uuid "870fc90f-e9e5-4a96-897f-0570f54fb533"))(junction(at 114.30000 76.20000)(diameter 0)(color 0 0 0 0)(uuid "c97daa3a-4cf6-4b8f-8cc5-1cc231cd096a"))(wire(pts(xy 144.78000 114.30000)(xy 114.30000 114.30000))(stroke(width 0)(type default))(uuid "d0fdae25-cc41-46dd-80de-25cd0d36af8e"))(wire(pts(xy 114.30000 114.30000)(xy 114.30000 109.22000))(stroke(width 0)(type default))(uuid "6470210e-c070-442a-944f-611c091e0005"))(junction(at 114.30000 109.22000)(diameter 0)(color 0 0 0 0)(uuid "4096d3d5-2609-4656-9835-bf9af6a8babd"))(symbol(lib_id "Tech49:C")(at 82.55000 107.95000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "4acf161d-753e-4471-8a8f-0b122e779c22")(property "Reference" "C204" (at 90.17000 105.41000 0)(effects(font(size 1.27 1.27))))(property "Value" "10uF / 25V" (at 90.17000 110.49000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 82.55000 107.95000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 82.55000 107.95000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "2881f480-ed5c-4b9a-bd77-a4331f602640"))(pin "2"(uuid "ec9cf33a-ca20-4b89-8e1d-5ad719865234"))(instances(project "Tech49-TIE-USB-Power"(path "/054b43cf-b80c-4f77-9a12-52ed27af80a4/1afc0e37-a69c-43f4-b054-955624209f4b"(reference "C204")(unit 1)))))(wire(pts(xy 82.55000 104.14000)(xy 82.55000 76.20000))(stroke(width 0)(type default))(uuid "43d71b2f-c08f-48eb-b425-dd62b04a9b88"))(junction(at 82.55000 76.20000)(diameter 0)(color 0 0 0 0)(uuid "2098d987-ce63-4996-981a-c90b1b1e09b7"))(wire(pts(xy 82.55000 111.76000)(xy 82.55000 190.50000))(stroke(width 0)(type default))(uuid "ae47872d-bb3f-4f68-800d-50c5963407a1"))(hierarchical_label "GND"(shape passive)(at 31.75000 190.50000 0)(effects(font(size 1.27 1.27))(justify left))(uuid "ff4b8fb3-73c9-4ce9-b0bc-edbc4d54af18"))(wire(pts(xy 31.75000 190.50000)(xy 323.85000 190.50000))(stroke(width 0)(type default))(uuid "f563677d-28c8-49be-9c57-e096072e1e95"))(junction(at 82.55000 190.50000)(diameter 0)(color 0 0 0 0)(uuid "d764a0cd-2db6-4dfc-b2f2-a8ab649ed458"))(wire(pts(xy 152.40000 119.38000)(xy 152.40000 190.50000))(stroke(width 0)(type default))(uuid "453b0827-b5a5-4c8a-98be-b00ffe694fa9"))(junction(at 152.40000 190.50000)(diameter 0)(color 0 0 0 0)(uuid "25120053-f7f3-445d-956b-1f7501a3672b"))(wire(pts(xy 160.02000 111.76000)(xy 342.90000 111.76000))(stroke(width 0)(type default))(uuid "5c1b39e8-16ef-4d02-a6b3-9c70480c88c4"))(hierarchical_label "LIGHT_5V"(shape passive)(at 342.90000 111.76000 0)(effects(font(size 1.27 1.27))(justify left))(uuid "238f2ef3-5128-40c9-ac5f-04b90d92ac7c"))(symbol(lib_id "Tech49:C")(at 292.10000 146.05000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "1d2e48cc-7e5c-4499-ba5e-ff7c845493a4")(property "Reference" "C205" (at 299.72000 143.51000 0)(effects(font(size 1.27 1.27))))(property "Value" "10uF / 25V" (at 299.72000 148.59000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 292.10000 146.05000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 292.10000 146.05000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "80bf24bf-2a88-4660-ae94-8345dd0758ec"))(pin "2"(uuid "01a3e7c6-73fc-49e0-aa72-e5fe2d972509"))(instances(project "Tech49-TIE-USB-Power"(path "/054b43cf-b80c-4f77-9a12-52ed27af80a4/1afc0e37-a69c-43f4-b054-955624209f4b"(reference "C205")(unit 1)))))(wire(pts(xy 292.10000 142.24000)(xy 292.10000 111.76000))(stroke(width 0)(type default))(uuid "a7b8f557-8a16-4d29-aa37-da99a883c893"))(junction(at 292.10000 111.76000)(diameter 0)(color 0 0 0 0)(uuid "69235c62-e511-4995-bc66-89ffae759647"))(wire(pts(xy 292.10000 149.86000)(xy 292.10000 190.50000))(stroke(width 0)(type default))(uuid "206ae7ff-bbc3-419e-bf73-9537190ee041"))(junction(at 292.10000 190.50000)(diameter 0)(color 0 0 0 0)(uuid "77cc2658-b8d5-4d46-9689-3f13eca90e69"))(symbol(lib_id "Tech49:C")(at 323.85000 146.05000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "7eb9c547-980f-4fe7-b05a-7150efc6e5c8")(property "Reference" "C206" (at 331.47000 143.51000 0)(effects(font(size 1.27 1.27))))(property "Value" "10uF / 25V" (at 331.47000 148.59000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 323.85000 146.05000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 323.85000 146.05000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "93c60994-07ce-4c20-b68d-ef56e60c2bde"))(pin "2"(uuid "a51f0cb7-0632-4eeb-9475-c0c7d7abf263"))(instances(project "Tech49-TIE-USB-Power"(path "/054b43cf-b80c-4f77-9a12-52ed27af80a4/1afc0e37-a69c-43f4-b054-955624209f4b"(reference "C206")(unit 1)))))(wire(pts(xy 323.85000 142.24000)(xy 323.85000 111.76000))(stroke(width 0)(type default))(uuid "1af3cd03-94ec-40a8-be9c-2ab74d0bf668"))(junction(at 323.85000 111.76000)(diameter 0)(color 0 0 0 0)(uuid "eb7ab34e-0b57-4067-a173-9bc96fa1b358"))(wire(pts(xy 323.85000 149.86000)(xy 323.85000 190.50000))(stroke(width 0)(type default))(uuid "fbe4ba37-56e5-43dc-8bf6-c968de562cca"))(junction(at 323.85000 190.50000)(diameter 0)(color 0 0 0 0)(uuid "b6af0e59-a4d0-40fe-9b79-3f351062e380"))(symbol(lib_id "Tech49:R")(at 234.95000 135.89000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "5babc9b3-ddd1-4f8c-bde5-cd4f00355e65")(property "Reference" "R205" (at 243.84000 133.35000 0)(effects(font(size 1.27 1.27))))(property "Value" "1.00M / 1%" (at 243.84000 138.43000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 234.95000 135.89000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 234.95000 135.89000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "e1c6c42d-2801-4fce-a091-766c3666d353"))(pin "2"(uuid "623ba76c-004f-4f2a-a6cd-6074f99bfaef"))(instances(project "Tech49-TIE-USB-Power"(path "/054b43cf-b80c-4f77-9a12-52ed27af80a4/1afc0e37-a69c-43f4-b054-955624209f4b"(reference "R205")(unit 1)))))(symbol(lib_id "Tech49:R")(at 234.95000 171.45000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "08f890a1-6d1e-4a44-a8c9-fc92267735dc")(property "Reference" "R206" (at 243.84000 168.91000 0)(effects(font(size 1.27 1.27))))(property "Value" "249k / 1%" (at 243.84000 173.99000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 234.95000 171.45000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 234.95000 171.45000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "f35921ee-4647-46d8-8fe3-b354587cc1e6"))(pin "2"(uuid "e0f3ce89-755e-49e5-935a-2f423cf9a5b2"))(instances(project "Tech49-TIE-USB-Power"(path "/054b43cf-b80c-4f77-9a12-52ed27af80a4/1afc0e37-a69c-43f4-b054-955624209f4b"(reference "R206")(unit 1)))))(wire(pts(xy 234.95000 132.08000)(xy 234.95000 111.76000))(stroke(width 0)(type default))(uuid "458959fc-6d28-40a4-84cb-acdfe3ae9b5b"))(junction(at 234.95000 111.76000)(diameter 0)(color 0 0 0 0)(uuid "ffa22565-0c6b-4a91-b2dc-8db16d9582ac"))(wire(pts(xy 234.95000 139.70000)(xy 234.95000 167.64000))(stroke(width 0)(type default))(uuid "d69430c9-fe8b-451c-8e2a-ba0b4e3f769e"))(wire(pts(xy 160.02000 114.30000)(xy 203.20000 114.30000))(stroke(width 0)(type default))(uuid "5a029585-f5e6-4e58-a61c-f5e843eeec69"))(wire(pts(xy 203.20000 114.30000)(xy 203.20000 153.67000))(stroke(width 0)(type default))(uuid "bac8abca-eb5b-448a-aaaf-aa5d640f84a5"))(wire(pts(xy 203.20000 153.67000)(xy 234.95000 153.67000))(stroke(width 0)(type default))(uuid "8cef040c-8e53-4651-bede-2607fc8c8a0e"))(junction(at 234.95000 153.67000)(diameter 0)(color 0 0 0 0)(uuid "eb0ad3f1-2871-4692-8b77-e04ad0de515c"))(wire(pts(xy 234.95000 175.26000)(xy 234.95000 190.50000))(stroke(width 0)(type default))(uuid "3bd17934-74e3-4253-813c-8e0f96246545"))(junction(at 234.95000 190.50000)(diameter 0)(color 0 0 0 0)(uuid "7d6324c9-77bd-421d-9ab3-0a81f4938a9e"))(symbol(lib_id "Tech49:PWR_FLAG")(at 190.50000 76.20000 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "815ce60a-684e-47dd-9ff5-c74e903f982b")(property "Reference" "#FLG204" (at 196.85000 73.66000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Value" "PWR_FLAG" (at 196.85000 78.74000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Footprint" "" (at 190.50000 76.20000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 190.50000 76.20000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "45eb6a3f-cfc7-4b88-81ff-3f934b9983be"))(instances(project "Tech49-TIE-USB-Power"(path "/054b43cf-b80c-4f77-9a12-52ed27af80a4/1afc0e37-a69c-43f4-b054-955624209f4b"(reference "#FLG204")(unit 1)))))(junction(at 190.50000 76.20000)(diameter 0)(color 0 0 0 0)(uuid "8f2416d9-c2c8-4f87-9e6f-fbbbf707989a"))(text "Vout = 1.0V x (1 + 1.00M / 249k) = 5.016V nominal. FB divider ~4uA."(at 31.75000 220.98000 0)(effects(font(size 1.2 1.2))(justify left))(uuid "a148e1bb-0829-4d9f-a2b9-7f35adeb85a5"))(text "C205 + C206 = 20uF nominal, placed directly at output/GND. Confirm effective capacitance under DC bias."(at 31.75000 232.41000 0)(effects(font(size 1.2 1.2))(justify left))(uuid "2f94e679-54f5-45d7-bda3-f94a8fe667e8"))(text "Inductor: 2.2uH, 74404024022, saturation ~1.9A. Generic footprint requires land-pattern confirmation."(at 31.75000 243.84000 0)(effects(font(size 1.2 1.2))(justify left))(uuid "6a9045cc-4dcd-4a34-b0e8-0eec926fd1f2")))
