@@ -2,7 +2,7 @@
 
 Datasheets for the TIE Fighter lighting project. Downloaded December 28, 2026. Manufacturer PDFs are preserved unchanged.
 
-**Controller selection:** PIC16F18313-I/SN is the selected eight-pin controller for the expanded wing chase. The Rev A schematic and BOM still describe the original PIC10F322 and two wing strobes; those design files have not yet been revised for the new controller or twelve wing LEDs. The PIC10F322 datasheet is retained as a Rev A reference.
+**Current bench design: Rev B.** The PIC16F18313-I/SN is the selected eight-pin controller for three wing-chase groups and one cannon driver. Use the [Rev B schematic and BOM](../Tech49-TIE-Lighting-RevB-Schematic-and-BOM.pdf) and [Rev B CSV parts list](../Tech49-TIE-Lighting-RevB-BOM.csv) for new wiring. Rev A files and its original PIC10F322 datasheet are retained as historical references. The circuit is not yet hardware tested; firmware, the KiCad project and PCB remain pending.
 
 | BOM / selected part | Purpose | Datasheet | Source |
 | --- | --- | --- | --- |
