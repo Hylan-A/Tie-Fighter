@@ -21,3 +21,11 @@ Approved concept saved December 28, 2026. A small carrier PCB seats flat in a sh
 Approved concept saved December 28, 2026. The short removable hatch is on the underside where the round cockpit meets the rectangular engine compartment, between the wing-support arms. The rear engine section stays intact. The battery slides through this local opening toward the cockpit with its forward end rising approximately **15 degrees above horizontal**. The hatch follows the surrounding cockpit/engine detail. This approved illustration supersedes the earlier rear-loading, steep-from-vertical and downward-slope concepts.
 
 Selected battery: Adafruit 1578 protected 500mAh LiPo, approximately 36 x 29 x 4.75mm plus lead/connector. The discussed approximately 30 x 15mm hatch area is preliminary; internal cavity, insertion envelope, wiring clearance, remaining walls and retention still require CAD verification. This is a reference illustration, not a modified STL or verified fit.
+
+## Approved cockpit window red-light slots
+
+![Cockpit window with nested red perimeter slots](TIE-Advanced-Cockpit-Double-Slot-Red-Glow-Approved.png)
+
+Approved concept saved December 28, 2026. Each black cockpit window section has two nested narrow perimeter slots, backlit with diffuse red light. The gray outer rim and radial window grid remain solid and unchanged. Short aligned solid bridges interrupt both slots and connect the black center and intermediate strip to the surrounding material. Most of each window remains opaque black.
+
+The second slot was discussed as approximately 1–2mm inward from the first, where window size permits. Exact slot widths, spacing, bridge dimensions, cavity depth and LED/diffuser placement remain subject to a small print test and final CAD checks. This illustration records the approved appearance; it is not a modified STL or a dimensionally verified design.
