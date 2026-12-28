@@ -6,16 +6,18 @@ Source: `models/original/body bottom (1).stl.stl`, Git blob `0abb0f83ba68f9bd97f
 
 The cannons are stepped/tapered, not a single constant diameter. Both sides agree to the reported precision.
 
-| Section | Current diameter | At +10% diameter | At +15% diameter |
-| --- | ---: | ---: | ---: |
-| Circular mounting base | 2.45mm | 2.69mm | 2.82mm |
-| Main barrel collar | 2.32mm | 2.55mm | 2.66mm |
-| Intermediate section | 1.99mm | 2.18mm | 2.28mm |
-| Narrow front section before nose rounding | 1.78mm | 1.96mm | 2.05mm |
+| Section | Current diameter | At +10% diameter | At +15% diameter | At +25% diameter |
+| --- | ---: | ---: | ---: | ---: |
+| Circular mounting base | 2.45mm | 2.69mm | 2.82mm | 3.06mm |
+| Main barrel collar | 2.32mm | 2.55mm | 2.66mm | 2.89mm |
+| Intermediate section | 1.99mm | 2.18mm | 2.28mm | 2.48mm |
+| Narrow front section before nose rounding | 1.78mm | 1.96mm | 2.05mm | 2.23mm |
+
+**Final-build decision:** Hylan selected a 25% increase in barrel/housing diameter, superseding the earlier 10–15% proposal. The enlarged main collar would be about 2.89mm and the narrow front section about 2.23mm. Enlarge the optical aperture as well: start testing around 1.2mm, with final size dependent on front-rim thickness, printing and light output. This is a design target, not an applied STL edit.
 
 Scaling columns are calculations for comparison, not applied edits. They do not imply that the mounting base should be enlarged; retaining its attachment and smoothly blending enlarged barrel surfaces remains a design option.
 
-The nose rounds down further to a roughly **0.99mm end-face circle**. Therefore the proposed approximately1mm light opening requires deliberate front-tip/recess modeling; the 1.78mm front-section measurement is not a guarantee of rim thickness at the very end face. LED package and carrier can remain hidden behind the aperture in the cockpit cavity.
+The nose rounds down further to a roughly **0.99mm end-face circle**. Therefore the original approximately1mm opening and the now-proposed larger aperture both require deliberate front-tip/recess modeling; the 1.78mm front-section measurement is not a guarantee of rim thickness at the very end face. LED package and carrier can remain hidden behind the aperture in the cockpit cavity.
 
 ## Measurement method
 
