@@ -1,6 +1,14 @@
-# TIE lighting: Rev C-P0 KiCad 10 draft
+# TIE lighting: Rev C-P1 KiCad 10 draft
 
 This revision implements the agreed **17 LEDs** with one red LED per engine. Both engine LEDs use one transistor channel and PWM: dim glow -> brighter -> dim glow. No extra engine LEDs, larger PIC, crystal or standalone flasher is added. The new Q5, R29 and R30 are needed to switch the original engine pair under PIC control. LED3/4 and R3/4 are intentionally absent to preserve existing reference numbers.
+
+## Connected schematic pages (C-P1 redraw)
+
+The controller is now a three-page conventional schematic with explicit wires, shared supply/return rails and junction dots. Page 1 shows the supply, PIC and programming header with wires to two hierarchical sheets. Double-click **WING CHASE** or **LIGHTING EFFECTS** in KiCad to open the complete resistor/LED/transistor wiring. Page 2 contains all twelve wing branches and three drivers; page 3 contains the two engine LEDs, cannon pair, cockpit LED and their drivers. The separate battery project also shows the two-cell series circuit with wires.
+
+Keep `Tech49-TIE-Wings.kicad_sch` and `Tech49-TIE-Effects.kicad_sch` beside the main controller schematic. Extract the complete ZIP rather than copying only the root schematic. The combined controller PDF has all three pages.
+
+The redraw preserves every component/pin connectivity group from C-P0: 41 controller nets and three battery nets. Components have the same UUIDs; the board associations follow components moved onto the new sheets. No parts or resistor values were added by this redraw. The board placement and battery copper routing are preserved. The circuit BOM remains Rev C; schematic presentation is C-P1.
 
 ## Open in KiCad
 
@@ -17,7 +25,7 @@ PDF copies are alongside each schematic. `Tech49.kicad_sym`, `Tech49.pretty` and
 
 - **Controller:** 46 x 40 mm, 61 footprints placed, electrical nets assigned, **unrouted**. DRC has 98 expected unconnected items and no other reported violations. References are on F.Fab for assembly review; silkscreen is deliberately sparse. This is a placement starting point, not a finished small board.
 - **Battery:** 64 x 30 mm, two BC2032-E2 holders and a two-wire output. Routed on two copper layers; DRC reports zero violations and zero unconnected items.
-- Both schematic ERC reports contain zero violations. Board pad nets were independently compared with the KiCad-exported XML netlists.
+- Both schematic ERC reports contain zero violations. Board pad nets were independently compared with the KiCad-exported XML netlists. Both boards pass the schematic-parity comparison (zero mismatches). See [redraw validation](verification.md).
 - Neither board is released for fabrication. Actual holder fit, board thickness (currently 1.6 mm), enclosure dimensions, wire strain relief and access are pending. No Gerbers or drill production package is supplied.
 - Firmware is **not yet written or bench tested**. The draft provides the hardware connections for the requested behavior. Original STLs remain unchanged.
 

@@ -1,0 +1,725 @@
+(kicad_sch(version 20250114)(generator "eeschema")(generator_version "10.0")(uuid "7187c000-8114-4833-b166-9b91c40dbafb")(paper "A3")(title_block(title "Wing chase: front, middle and rear")(date "2026-12-28")(rev "C-P1")(company "Tech 49 Lab")(comment 1 "Connected schematic redraw; preliminary hardware"))(lib_symbols(symbol "Tech49:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Tech49:LED"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "LED diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LED_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "LED_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Tech49:Q_NPN_BEC"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Q_NPN_BEC"
+			(at 5.08 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "NPN transistor, base/emitter/collector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "BJT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Q_NPN_BEC_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy 0.635 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 1.905) (xy 0.635 -1.905)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.27 0)
+				(radius 2.8194)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Q_NPN_BEC_1_1"
+			(polyline
+				(pts
+					(xy 0.635 0.635) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 -0.635) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Tech49:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))(text "TWELVE WING LIGHTS / THREE FRONT-TO-BACK CHASE STAGES"(at 19.05000 19.05000 0)(effects(font(size 1.7 1.7))(justify left))(uuid "37f8b24c-bd14-4525-92ce-9496488dd5d1"))(hierarchical_label "VLED"(shape passive)(at 19.05000 44.45000 0)(effects(font(size 1.27 1.27))(justify left))(uuid "7e8ea086-0041-41eb-b480-7b25f7b8313e"))(wire(pts(xy 19.05000 44.45000)(xy 361.95000 44.45000))(stroke(width 0)(type default))(uuid "beb7cf5f-0c65-429b-8851-153decd33fd9"))(hierarchical_label "GND"(shape passive)(at 19.05000 220.98000 0)(effects(font(size 1.27 1.27))(justify left))(uuid "5a3a9585-ee0c-4f71-976e-95502c9ec7c4"))(wire(pts(xy 19.05000 220.98000)(xy 336.55000 220.98000))(stroke(width 0)(type default))(uuid "aa47ec8e-918d-4a61-9cd1-842b514981a9"))(text "FRONT / Q1"(at 44.45000 35.56000 0)(effects(font(size 1.4 1.4))(justify left))(uuid "c6d5a1db-37d5-4260-93f8-30f81316dd4c"))(symbol(lib_id "Tech49:R")(at 44.45000 69.85000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "72b12458-dee1-4014-8c06-adc5c26f7bd3")(property "Reference" "R6" (at 50.80000 67.31000 0)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 50.80000 72.39000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 44.45000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 44.45000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "3404e349-a020-40e3-a5dd-8bcea3fc79b7"))(pin "2"(uuid "e74ccbaf-1e23-411a-be7f-0e04990c97dd"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R6")(unit 1)))))(symbol(lib_id "Tech49:LED")(at 44.45000 101.60000 90)(unit 1)(in_bom yes)(on_board no)(dnp no)(uuid "8b6d8ff1-aceb-4c65-805e-0e79f84fac03")(property "Reference" "LED6" (at 36.83000 99.06000 90)(effects(font(size 1.27 1.27))))(property "Value" "YEL" (at 36.83000 104.14000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "" (at 44.45000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 44.45000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "5fa96f3f-706e-4b7c-b0e3-b8dbd0a65c2e"))(pin "2"(uuid "34d8330e-1f33-4d80-a702-242f6693f8a8"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "LED6")(unit 1)))))(symbol(lib_id "Tech49:Conn_01x02")(at 59.69000 91.44000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "24a10a74-3c88-4f9b-a5ee-1db272b0be3d")(property "Reference" "J106" (at 59.69000 86.36000 0)(effects(font(size 1.27 1.27))))(property "Value" "LED6 pads" (at 66.04000 93.98000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Footprint" "Tech49:WirePair" (at 59.69000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 59.69000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "ff3e0d2a-336d-494d-8894-60975a1d9d80"))(pin "2"(uuid "9d8dfd8c-e91d-40e7-8102-6c392b733ccf"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "J106")(unit 1)))))(wire(pts(xy 44.45000 66.04000)(xy 44.45000 44.45000))(stroke(width 0)(type default))(uuid "befa5d16-9c26-496e-a081-6d622dff7c5e"))(junction(at 44.45000 44.45000)(diameter 0)(color 0 0 0 0)(uuid "0a0e3ba5-ff76-45bf-82d1-a1f87b520378"))(wire(pts(xy 44.45000 73.66000)(xy 44.45000 97.79000))(stroke(width 0)(type default))(uuid "63c4f6bb-4df9-4d1e-b868-8cb7387098ac"))(wire(pts(xy 44.45000 85.09000)(xy 52.07000 85.09000))(stroke(width 0)(type default))(uuid "0ce400b0-fbfb-4867-9944-bb39c49d6536"))(wire(pts(xy 52.07000 85.09000)(xy 52.07000 91.44000))(stroke(width 0)(type default))(uuid "ae415de7-25d6-499c-a7a3-12e492dc3c0c"))(wire(pts(xy 52.07000 91.44000)(xy 54.61000 91.44000))(stroke(width 0)(type default))(uuid "5b5df1a9-fa0b-4d52-99f8-ad6a395ec2cf"))(junction(at 44.45000 85.09000)(diameter 0)(color 0 0 0 0)(uuid "639394a4-58c8-4878-8523-cf03a90509ce"))(wire(pts(xy 44.45000 105.41000)(xy 44.45000 127.00000))(stroke(width 0)(type default))(uuid "45561645-78e0-4ebf-b911-f67e089265ea"))(wire(pts(xy 44.45000 114.30000)(xy 53.34000 114.30000))(stroke(width 0)(type default))(uuid "f49f0a3b-864a-490a-a9a2-f2f96c53066e"))(wire(pts(xy 53.34000 114.30000)(xy 53.34000 93.98000))(stroke(width 0)(type default))(uuid "bc8853e0-a6c9-4f28-a37b-c71fbbe535f5"))(wire(pts(xy 53.34000 93.98000)(xy 54.61000 93.98000))(stroke(width 0)(type default))(uuid "807b34e3-4d1c-41dc-bf3e-d6384c8837d8"))(junction(at 44.45000 114.30000)(diameter 0)(color 0 0 0 0)(uuid "b2f29f38-4811-4c9a-bde0-3470972bb2a9"))(text "LT"(at 49.53000 54.61000 0)(effects(font(size 1.1 1.1))(justify left))(uuid "5b70bec0-844e-40dd-82c0-4028b9272460"))(symbol(lib_id "Tech49:R")(at 69.85000 69.85000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "317ffaf8-a36e-435a-8b52-176d246f2876")(property "Reference" "R7" (at 76.20000 67.31000 0)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 76.20000 72.39000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 69.85000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 69.85000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "a14f52ab-54d5-405c-bfc1-00feee0bf97e"))(pin "2"(uuid "46ebc287-9fe7-4863-bdbc-eeb41ba223d4"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R7")(unit 1)))))(symbol(lib_id "Tech49:LED")(at 69.85000 101.60000 90)(unit 1)(in_bom yes)(on_board no)(dnp no)(uuid "2068fb03-2a37-4c57-b50c-6f0f4d423478")(property "Reference" "LED7" (at 62.23000 99.06000 90)(effects(font(size 1.27 1.27))))(property "Value" "YEL" (at 62.23000 104.14000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "" (at 69.85000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 69.85000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "ca3be8dc-ddeb-4a28-9131-21160486e81b"))(pin "2"(uuid "5b388407-81cf-4092-a9ab-3ea6759769b9"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "LED7")(unit 1)))))(symbol(lib_id "Tech49:Conn_01x02")(at 85.09000 91.44000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "6c9b70a9-ff90-4de6-a69c-16f67a56d992")(property "Reference" "J107" (at 85.09000 86.36000 0)(effects(font(size 1.27 1.27))))(property "Value" "LED7 pads" (at 91.44000 93.98000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Footprint" "Tech49:WirePair" (at 85.09000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 85.09000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "03ebd2d6-1997-4839-977b-67c54e7a0fb2"))(pin "2"(uuid "ebf12c2e-afaf-49f8-8358-057a7c9b9c1c"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "J107")(unit 1)))))(wire(pts(xy 69.85000 66.04000)(xy 69.85000 44.45000))(stroke(width 0)(type default))(uuid "7b906c0c-21d7-41b6-8671-0a9e98f3ce76"))(junction(at 69.85000 44.45000)(diameter 0)(color 0 0 0 0)(uuid "26cdf127-1436-42c7-81ea-a4fe200db7d1"))(wire(pts(xy 69.85000 73.66000)(xy 69.85000 97.79000))(stroke(width 0)(type default))(uuid "54697035-5ba3-4a53-8e0f-b36dded7686e"))(wire(pts(xy 69.85000 85.09000)(xy 77.47000 85.09000))(stroke(width 0)(type default))(uuid "0bcaf723-45f4-459b-b945-ec9b932e109b"))(wire(pts(xy 77.47000 85.09000)(xy 77.47000 91.44000))(stroke(width 0)(type default))(uuid "292d1b31-9417-4adc-8795-29176ff16f19"))(wire(pts(xy 77.47000 91.44000)(xy 80.01000 91.44000))(stroke(width 0)(type default))(uuid "e0e9ff8d-7370-4106-800e-dc79c7ee5592"))(junction(at 69.85000 85.09000)(diameter 0)(color 0 0 0 0)(uuid "80fec599-8164-4816-8ddd-7a998476e958"))(wire(pts(xy 69.85000 105.41000)(xy 69.85000 127.00000))(stroke(width 0)(type default))(uuid "6700cebe-ebe2-47df-bd13-859f438d13d5"))(wire(pts(xy 69.85000 114.30000)(xy 78.74000 114.30000))(stroke(width 0)(type default))(uuid "f23a2b84-2528-4945-8383-0f58e27a4490"))(wire(pts(xy 78.74000 114.30000)(xy 78.74000 93.98000))(stroke(width 0)(type default))(uuid "e09257db-829c-486f-b159-2752351ee76c"))(wire(pts(xy 78.74000 93.98000)(xy 80.01000 93.98000))(stroke(width 0)(type default))(uuid "bb7fb46d-5bcf-4502-8adb-d6e3a646cd1f"))(junction(at 69.85000 114.30000)(diameter 0)(color 0 0 0 0)(uuid "e88c2705-48d1-41cd-85fb-43ab39a9ca0f"))(text "LB"(at 74.93000 54.61000 0)(effects(font(size 1.1 1.1))(justify left))(uuid "04cc5515-be7f-4b03-a0bc-ac5bb124029b"))(symbol(lib_id "Tech49:R")(at 95.25000 69.85000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "d18d391a-05eb-4814-9061-15e308e9d872")(property "Reference" "R8" (at 101.60000 67.31000 0)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 101.60000 72.39000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 95.25000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 95.25000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "f5731109-4eed-452b-9122-fd67adca94e6"))(pin "2"(uuid "fe05e486-518f-4e8e-a104-7b8bde2753e1"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R8")(unit 1)))))(symbol(lib_id "Tech49:LED")(at 95.25000 101.60000 90)(unit 1)(in_bom yes)(on_board no)(dnp no)(uuid "1495b02e-d2d2-4fc1-b66c-66b4b7db357a")(property "Reference" "LED8" (at 87.63000 99.06000 90)(effects(font(size 1.27 1.27))))(property "Value" "YEL" (at 87.63000 104.14000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "" (at 95.25000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 95.25000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "4e0293d9-1fe1-47e5-91cd-b2a2e7e88cff"))(pin "2"(uuid "2d54295a-4108-47e2-9ac2-45e8ce4df7f5"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "LED8")(unit 1)))))(symbol(lib_id "Tech49:Conn_01x02")(at 110.49000 91.44000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "fba0873e-8cd9-4564-b448-8b614e0855aa")(property "Reference" "J108" (at 110.49000 86.36000 0)(effects(font(size 1.27 1.27))))(property "Value" "LED8 pads" (at 116.84000 93.98000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Footprint" "Tech49:WirePair" (at 110.49000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 110.49000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "68fb17c4-bd4d-436b-bd4d-bbbf3e33e0d4"))(pin "2"(uuid "8a22b76c-a0eb-4035-9d2f-e1747dadf917"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "J108")(unit 1)))))(wire(pts(xy 95.25000 66.04000)(xy 95.25000 44.45000))(stroke(width 0)(type default))(uuid "f0ad7cf9-8aad-4986-9879-04825a00bef7"))(junction(at 95.25000 44.45000)(diameter 0)(color 0 0 0 0)(uuid "8d9b027d-b08b-4066-bc69-3eae7c6684f4"))(wire(pts(xy 95.25000 73.66000)(xy 95.25000 97.79000))(stroke(width 0)(type default))(uuid "855b6cb1-4e2b-4b70-9eab-df5ead79af79"))(wire(pts(xy 95.25000 85.09000)(xy 102.87000 85.09000))(stroke(width 0)(type default))(uuid "e56e21fb-ce18-4f21-aac0-f58ec4f92d38"))(wire(pts(xy 102.87000 85.09000)(xy 102.87000 91.44000))(stroke(width 0)(type default))(uuid "d9cbd0cd-78c3-43ff-bda4-9a3ca843a91f"))(wire(pts(xy 102.87000 91.44000)(xy 105.41000 91.44000))(stroke(width 0)(type default))(uuid "fb560d15-824c-45e9-a736-be910eb4df01"))(junction(at 95.25000 85.09000)(diameter 0)(color 0 0 0 0)(uuid "385b0f51-3ad9-425f-a3d3-9a51f2550eae"))(wire(pts(xy 95.25000 105.41000)(xy 95.25000 127.00000))(stroke(width 0)(type default))(uuid "37bc9c21-dc62-435c-8b80-de54b2697337"))(wire(pts(xy 95.25000 114.30000)(xy 104.14000 114.30000))(stroke(width 0)(type default))(uuid "3f33f530-0684-422e-abb9-d1b64d317267"))(wire(pts(xy 104.14000 114.30000)(xy 104.14000 93.98000))(stroke(width 0)(type default))(uuid "143fe9cb-8220-4557-bb96-0dfbae0378b9"))(wire(pts(xy 104.14000 93.98000)(xy 105.41000 93.98000))(stroke(width 0)(type default))(uuid "00eacec0-4f99-4e34-93e5-255b715b55b6"))(junction(at 95.25000 114.30000)(diameter 0)(color 0 0 0 0)(uuid "8d86564e-f010-4c0e-b28a-23d1e1a2c1ff"))(text "RT"(at 100.33000 54.61000 0)(effects(font(size 1.1 1.1))(justify left))(uuid "899dfb96-5b94-4a49-92e7-b3674d04a39c"))(symbol(lib_id "Tech49:R")(at 120.65000 69.85000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "ca483fe5-9118-4f58-b842-1d662fd93d5c")(property "Reference" "R9" (at 127.00000 67.31000 0)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 127.00000 72.39000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 120.65000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 120.65000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "bc194908-1afe-4314-9029-33f250c08898"))(pin "2"(uuid "c7ac6dbc-11e8-49e9-a333-ebe28af01b9b"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R9")(unit 1)))))(symbol(lib_id "Tech49:LED")(at 120.65000 101.60000 90)(unit 1)(in_bom yes)(on_board no)(dnp no)(uuid "9d166dab-fc8f-4774-9bbc-b64af3b3c4c9")(property "Reference" "LED9" (at 113.03000 99.06000 90)(effects(font(size 1.27 1.27))))(property "Value" "YEL" (at 113.03000 104.14000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "" (at 120.65000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 120.65000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "9ec72994-775c-4269-8909-40e72aa8be65"))(pin "2"(uuid "1e5d4369-a2c7-4610-8fff-82027ad7eab5"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "LED9")(unit 1)))))(symbol(lib_id "Tech49:Conn_01x02")(at 135.89000 91.44000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "20e87f62-46f8-4b0b-b7e0-52e5a78f3e43")(property "Reference" "J109" (at 135.89000 86.36000 0)(effects(font(size 1.27 1.27))))(property "Value" "LED9 pads" (at 142.24000 93.98000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Footprint" "Tech49:WirePair" (at 135.89000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 135.89000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "025be8c5-bf17-460a-ae91-474d68f495b6"))(pin "2"(uuid "3bc58d70-3ae0-4b16-8b49-a17d8ff77a87"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "J109")(unit 1)))))(wire(pts(xy 120.65000 66.04000)(xy 120.65000 44.45000))(stroke(width 0)(type default))(uuid "8f0b5d88-f107-42ae-bc28-7dfd309a732c"))(junction(at 120.65000 44.45000)(diameter 0)(color 0 0 0 0)(uuid "cc371faf-cd0b-4b28-8134-65af50831bc8"))(wire(pts(xy 120.65000 73.66000)(xy 120.65000 97.79000))(stroke(width 0)(type default))(uuid "c1d17b93-0a91-4819-af47-f996c130ea4f"))(wire(pts(xy 120.65000 85.09000)(xy 128.27000 85.09000))(stroke(width 0)(type default))(uuid "17ff3e67-adab-4135-a2c3-8f127acd6f46"))(wire(pts(xy 128.27000 85.09000)(xy 128.27000 91.44000))(stroke(width 0)(type default))(uuid "b10b724f-50fc-4daa-ae53-7ee5a0b618a6"))(wire(pts(xy 128.27000 91.44000)(xy 130.81000 91.44000))(stroke(width 0)(type default))(uuid "14e433ef-f920-481e-92ba-50d80ea7fbdb"))(junction(at 120.65000 85.09000)(diameter 0)(color 0 0 0 0)(uuid "22b67a87-49b5-468e-bbe2-f75014289910"))(wire(pts(xy 120.65000 105.41000)(xy 120.65000 127.00000))(stroke(width 0)(type default))(uuid "366ee6b7-ba5b-442e-80e3-383ebe90433e"))(wire(pts(xy 120.65000 114.30000)(xy 129.54000 114.30000))(stroke(width 0)(type default))(uuid "dfe42e79-220b-4abe-bc6d-efea11c052b8"))(wire(pts(xy 129.54000 114.30000)(xy 129.54000 93.98000))(stroke(width 0)(type default))(uuid "255f577d-2e0c-4bc5-aadc-6ce2c75090c4"))(wire(pts(xy 129.54000 93.98000)(xy 130.81000 93.98000))(stroke(width 0)(type default))(uuid "5284b157-c3de-479f-9c9c-260a9a863d98"))(junction(at 120.65000 114.30000)(diameter 0)(color 0 0 0 0)(uuid "fb5a5955-e948-4e79-8f6c-b56d15014332"))(text "RB"(at 125.73000 54.61000 0)(effects(font(size 1.1 1.1))(justify left))(uuid "08181cd5-73e5-4186-bcea-09f201e8db98"))(wire(pts(xy 44.45000 127.00000)(xy 120.65000 127.00000))(stroke(width 0)(type default))(uuid "864a33e1-562d-44d9-8d36-f9557f3f4c98"))(junction(at 69.85000 127.00000)(diameter 0)(color 0 0 0 0)(uuid "cc4f51ab-bd3b-493d-8cf5-efc9855719ed"))(junction(at 95.25000 127.00000)(diameter 0)(color 0 0 0 0)(uuid "10b510dd-34a1-4fcf-bf84-127976652677"))(label "FRONT_RET"(at 44.45000 127.00000 0)(effects(font(size 1 1))(justify left bottom))(uuid "f9b992d2-c308-47d6-80c7-e92ee718145f"))(symbol(lib_id "Tech49:Q_NPN_BEC")(at 92.71000 177.80000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "29883a12-52be-453f-8e0d-0867a1e39a34")(property "Reference" "Q1" (at 104.14000 175.26000 0)(effects(font(size 1.27 1.27))))(property "Value" "MMBT3904" (at 104.14000 181.61000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 92.71000 177.80000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 92.71000 177.80000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "86d04e01-dd8b-4511-b272-224b99ac4087"))(pin "2"(uuid "7467ad8f-d0a0-4b61-b967-50cec27b7061"))(pin "3"(uuid "1a246fbd-7b02-48f3-8f6a-0fba242584ec"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "Q1")(unit 1)))))(symbol(lib_id "Tech49:R")(at 63.50000 177.80000 90)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "9baab77b-c8c2-4ed3-a4e4-0ddee61c7e18")(property "Reference" "R20" (at 63.50000 171.45000 90)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 63.50000 175.26000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 63.50000 177.80000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 63.50000 177.80000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "43c222e0-56c3-4910-939d-7a3a5920214f"))(pin "2"(uuid "71fd4fa9-d805-4867-8112-45d73bdcb013"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R20")(unit 1)))))(symbol(lib_id "Tech49:R")(at 78.74000 200.66000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "e60a8610-23be-4cef-a925-c3fa4641250a")(property "Reference" "R24" (at 69.85000 199.39000 0)(effects(font(size 1.27 1.27))))(property "Value" "100k" (at 69.85000 204.47000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 78.74000 200.66000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 78.74000 200.66000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "38c95f85-3079-48f2-92c4-72e5dd7a59d7"))(pin "2"(uuid "7c7bb00d-852f-49f6-b9c6-ca9a254188bd"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R24")(unit 1)))))(wire(pts(xy 67.31000 177.80000)(xy 87.63000 177.80000))(stroke(width 0)(type default))(uuid "6e6dbefe-14a7-4e64-a26b-7b2d113a17f3"))(wire(pts(xy 78.74000 177.80000)(xy 78.74000 196.85000))(stroke(width 0)(type default))(uuid "aec26027-fa3e-4c5a-9a0f-5887f9afdc53"))(junction(at 78.74000 177.80000)(diameter 0)(color 0 0 0 0)(uuid "21fafa1b-7e80-420d-8b91-c83515545245"))(wire(pts(xy 78.74000 204.47000)(xy 78.74000 220.98000))(stroke(width 0)(type default))(uuid "c582e699-8f06-445d-a5e0-c5bfb78554b5"))(junction(at 78.74000 220.98000)(diameter 0)(color 0 0 0 0)(uuid "8a8b8676-4b05-4586-8fec-655fba03e5cf"))(wire(pts(xy 95.25000 182.88000)(xy 95.25000 220.98000))(stroke(width 0)(type default))(uuid "3b55f7ae-629f-4ef4-ab54-716187c335e0"))(junction(at 95.25000 220.98000)(diameter 0)(color 0 0 0 0)(uuid "66788c10-c8bb-4c49-8bed-0a78f986e48a"))(wire(pts(xy 95.25000 172.72000)(xy 95.25000 127.00000))(stroke(width 0)(type default))(uuid "e0541b09-694a-46e2-988e-e85d678f01be"))(hierarchical_label "FRONT"(shape input)(at 26.67000 177.80000 0)(effects(font(size 1.27 1.27))(justify left))(uuid "624b7aef-f02b-4f17-b29f-9462b95d5fcf"))(wire(pts(xy 26.67000 177.80000)(xy 59.69000 177.80000))(stroke(width 0)(type default))(uuid "33859a70-0222-4cca-8d43-c3741b7d82dc"))(text "MIDDLE / Q2"(at 165.10000 35.56000 0)(effects(font(size 1.4 1.4))(justify left))(uuid "35d91634-75ba-4ca6-aa3d-34196c35b4e8"))(symbol(lib_id "Tech49:R")(at 165.10000 69.85000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "813ddd30-56fe-4e81-af29-fe7869d6cfeb")(property "Reference" "R10" (at 171.45000 67.31000 0)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 171.45000 72.39000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 165.10000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 165.10000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "558e56fa-f0b7-4765-a932-c84da94d9121"))(pin "2"(uuid "87397d4a-1934-473b-aa0b-41b9743b9ed1"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R10")(unit 1)))))(symbol(lib_id "Tech49:LED")(at 165.10000 101.60000 90)(unit 1)(in_bom yes)(on_board no)(dnp no)(uuid "db22752a-d2d2-4757-ad3b-9a2977d9ca77")(property "Reference" "LED10" (at 157.48000 99.06000 90)(effects(font(size 1.27 1.27))))(property "Value" "YEL" (at 157.48000 104.14000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "" (at 165.10000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 165.10000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "122b74bf-d4bd-4b9e-97ae-a549fefb2765"))(pin "2"(uuid "b9a93e17-9a08-4965-80e4-f1b7d13b0c2d"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "LED10")(unit 1)))))(symbol(lib_id "Tech49:Conn_01x02")(at 180.34000 91.44000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "7f11d5e9-d7bc-4c8c-82bc-51539c315ea3")(property "Reference" "J110" (at 180.34000 86.36000 0)(effects(font(size 1.27 1.27))))(property "Value" "LED10 pads" (at 186.69000 93.98000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Footprint" "Tech49:WirePair" (at 180.34000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 180.34000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "eb3882a0-4c95-47c0-9120-72dbf22e5140"))(pin "2"(uuid "392a8ebf-9364-4858-9b44-111e4e0358d1"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "J110")(unit 1)))))(wire(pts(xy 165.10000 66.04000)(xy 165.10000 44.45000))(stroke(width 0)(type default))(uuid "9c95d730-3f6e-4620-883e-34d23369f934"))(junction(at 165.10000 44.45000)(diameter 0)(color 0 0 0 0)(uuid "e1260c27-4f94-4902-a66a-496ed095da38"))(wire(pts(xy 165.10000 73.66000)(xy 165.10000 97.79000))(stroke(width 0)(type default))(uuid "5447ca18-0859-4a94-bf7e-40b36ec5a3a8"))(wire(pts(xy 165.10000 85.09000)(xy 172.72000 85.09000))(stroke(width 0)(type default))(uuid "fed8d93c-e662-42fe-96bc-2ee2f3631d3c"))(wire(pts(xy 172.72000 85.09000)(xy 172.72000 91.44000))(stroke(width 0)(type default))(uuid "45d3ed03-c611-407a-b487-7f06ce4e6a04"))(wire(pts(xy 172.72000 91.44000)(xy 175.26000 91.44000))(stroke(width 0)(type default))(uuid "f83b6ebb-d881-4dd3-aa2c-652c37e1ff42"))(junction(at 165.10000 85.09000)(diameter 0)(color 0 0 0 0)(uuid "ac656148-4cc0-4b38-a36b-51bef3d1f919"))(wire(pts(xy 165.10000 105.41000)(xy 165.10000 127.00000))(stroke(width 0)(type default))(uuid "c876ab30-093f-4309-aee9-d444986da886"))(wire(pts(xy 165.10000 114.30000)(xy 173.99000 114.30000))(stroke(width 0)(type default))(uuid "18facb7b-eec6-41be-8c3b-c51e9fde0f9b"))(wire(pts(xy 173.99000 114.30000)(xy 173.99000 93.98000))(stroke(width 0)(type default))(uuid "bfff9920-b8cb-4c91-b197-32fcadbdd783"))(wire(pts(xy 173.99000 93.98000)(xy 175.26000 93.98000))(stroke(width 0)(type default))(uuid "7963db17-b54e-4731-9880-9b642c5356a4"))(junction(at 165.10000 114.30000)(diameter 0)(color 0 0 0 0)(uuid "5687e7f9-a919-4b7f-8290-34062a1dffb2"))(text "LT"(at 170.18000 54.61000 0)(effects(font(size 1.1 1.1))(justify left))(uuid "f353a3c5-c9fd-407f-abeb-ae2330b38734"))(symbol(lib_id "Tech49:R")(at 190.50000 69.85000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "1449d415-5f74-4113-874e-0bf928622c3e")(property "Reference" "R11" (at 196.85000 67.31000 0)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 196.85000 72.39000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 190.50000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 190.50000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "94ad8006-8469-4439-b6d1-37708bbdb374"))(pin "2"(uuid "5a2679a1-c98b-4f7f-8258-09449e708e9d"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R11")(unit 1)))))(symbol(lib_id "Tech49:LED")(at 190.50000 101.60000 90)(unit 1)(in_bom yes)(on_board no)(dnp no)(uuid "f88bfec6-d680-4b4a-b0e6-208879329891")(property "Reference" "LED11" (at 182.88000 99.06000 90)(effects(font(size 1.27 1.27))))(property "Value" "YEL" (at 182.88000 104.14000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "" (at 190.50000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 190.50000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "604855be-d650-4c90-a149-4810c7d569e5"))(pin "2"(uuid "f9fbd83e-0620-4a18-9362-9720d54d20c2"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "LED11")(unit 1)))))(symbol(lib_id "Tech49:Conn_01x02")(at 205.74000 91.44000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "56b0bc08-3aca-4afc-bc9e-4b9a9a05f8d0")(property "Reference" "J111" (at 205.74000 86.36000 0)(effects(font(size 1.27 1.27))))(property "Value" "LED11 pads" (at 212.09000 93.98000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Footprint" "Tech49:WirePair" (at 205.74000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 205.74000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "c7a79b34-338e-41b4-8be9-3392f7b3a61b"))(pin "2"(uuid "4ea57a75-9d5d-4e47-ba13-7e76126729af"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "J111")(unit 1)))))(wire(pts(xy 190.50000 66.04000)(xy 190.50000 44.45000))(stroke(width 0)(type default))(uuid "335efb06-062b-4049-8cc6-5d4b536e1079"))(junction(at 190.50000 44.45000)(diameter 0)(color 0 0 0 0)(uuid "15f0011b-d459-4cd4-982a-4c287c97852a"))(wire(pts(xy 190.50000 73.66000)(xy 190.50000 97.79000))(stroke(width 0)(type default))(uuid "8227fc64-0c45-4413-b662-3e3d02aa2e5a"))(wire(pts(xy 190.50000 85.09000)(xy 198.12000 85.09000))(stroke(width 0)(type default))(uuid "8749a72c-46ee-4d1d-837a-93385122097b"))(wire(pts(xy 198.12000 85.09000)(xy 198.12000 91.44000))(stroke(width 0)(type default))(uuid "3ee0e09e-5c84-4eff-8252-679cf6d49b28"))(wire(pts(xy 198.12000 91.44000)(xy 200.66000 91.44000))(stroke(width 0)(type default))(uuid "f1014f0b-b86f-4454-a2e2-560d04b7582e"))(junction(at 190.50000 85.09000)(diameter 0)(color 0 0 0 0)(uuid "7263247f-b1ca-499d-9b60-a2252500b472"))(wire(pts(xy 190.50000 105.41000)(xy 190.50000 127.00000))(stroke(width 0)(type default))(uuid "d10d62da-77a8-45c3-91ad-770d859b5029"))(wire(pts(xy 190.50000 114.30000)(xy 199.39000 114.30000))(stroke(width 0)(type default))(uuid "8547842d-da6e-4422-8ede-d4f839b56dea"))(wire(pts(xy 199.39000 114.30000)(xy 199.39000 93.98000))(stroke(width 0)(type default))(uuid "3a6198f6-1096-4670-bf4b-cadc5edf3ade"))(wire(pts(xy 199.39000 93.98000)(xy 200.66000 93.98000))(stroke(width 0)(type default))(uuid "0820f711-30f2-4978-b392-c992f9202d39"))(junction(at 190.50000 114.30000)(diameter 0)(color 0 0 0 0)(uuid "ca5d9c53-db0a-47ee-8b02-c8dc00eb1b5b"))(text "LB"(at 195.58000 54.61000 0)(effects(font(size 1.1 1.1))(justify left))(uuid "ff0e5116-96ec-412b-aad6-cb965b3f2cd9"))(symbol(lib_id "Tech49:R")(at 215.90000 69.85000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "4d101e6d-dfb1-473c-8c62-568c16263daa")(property "Reference" "R12" (at 222.25000 67.31000 0)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 222.25000 72.39000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 215.90000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 215.90000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "4d5466e2-3987-4082-9ab3-5a5c988f5f92"))(pin "2"(uuid "2a47b83c-ee86-4755-a0d2-2c6b48852cfb"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R12")(unit 1)))))(symbol(lib_id "Tech49:LED")(at 215.90000 101.60000 90)(unit 1)(in_bom yes)(on_board no)(dnp no)(uuid "d70f640b-1012-45d6-b688-28f1abe82b15")(property "Reference" "LED12" (at 208.28000 99.06000 90)(effects(font(size 1.27 1.27))))(property "Value" "YEL" (at 208.28000 104.14000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "" (at 215.90000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 215.90000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "6b6757dc-f89f-40b6-9ddd-8ce1c9ba60d1"))(pin "2"(uuid "2243c476-1a66-4006-bb28-c9ecff694b25"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "LED12")(unit 1)))))(symbol(lib_id "Tech49:Conn_01x02")(at 231.14000 91.44000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "ebcf9328-6f34-48cd-9551-46578c182271")(property "Reference" "J112" (at 231.14000 86.36000 0)(effects(font(size 1.27 1.27))))(property "Value" "LED12 pads" (at 237.49000 93.98000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Footprint" "Tech49:WirePair" (at 231.14000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 231.14000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "e1be0fc7-e0e4-4562-beb7-6c7ba25825b8"))(pin "2"(uuid "c9416f44-f86a-4750-8c61-ec6b6f8f2e87"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "J112")(unit 1)))))(wire(pts(xy 215.90000 66.04000)(xy 215.90000 44.45000))(stroke(width 0)(type default))(uuid "6a9462bb-ce43-45fe-9f00-fc76658c1652"))(junction(at 215.90000 44.45000)(diameter 0)(color 0 0 0 0)(uuid "de294494-f675-48f9-8e8b-10ba4baaa71d"))(wire(pts(xy 215.90000 73.66000)(xy 215.90000 97.79000))(stroke(width 0)(type default))(uuid "921f1c24-f50b-4ae5-b496-0308c99b0c4c"))(wire(pts(xy 215.90000 85.09000)(xy 223.52000 85.09000))(stroke(width 0)(type default))(uuid "fd8cad86-03ef-4afb-a22d-8778d2ce1a46"))(wire(pts(xy 223.52000 85.09000)(xy 223.52000 91.44000))(stroke(width 0)(type default))(uuid "68351078-687d-4fd2-82ae-a0f634d6b8d3"))(wire(pts(xy 223.52000 91.44000)(xy 226.06000 91.44000))(stroke(width 0)(type default))(uuid "2330036f-7013-420f-b784-a89b85a160c2"))(junction(at 215.90000 85.09000)(diameter 0)(color 0 0 0 0)(uuid "9fc992aa-2908-473e-894b-eb43329348fd"))(wire(pts(xy 215.90000 105.41000)(xy 215.90000 127.00000))(stroke(width 0)(type default))(uuid "a5abd1bb-70d9-49f1-9b4c-c017d685cdf2"))(wire(pts(xy 215.90000 114.30000)(xy 224.79000 114.30000))(stroke(width 0)(type default))(uuid "f6502f4d-baf8-4234-9aa4-a77f88f79bbe"))(wire(pts(xy 224.79000 114.30000)(xy 224.79000 93.98000))(stroke(width 0)(type default))(uuid "a01dce99-c294-4c08-b12c-fff901a2624b"))(wire(pts(xy 224.79000 93.98000)(xy 226.06000 93.98000))(stroke(width 0)(type default))(uuid "685423a8-280a-499b-a3c7-7e8005ad6d90"))(junction(at 215.90000 114.30000)(diameter 0)(color 0 0 0 0)(uuid "2fe26990-bb75-4821-a7f6-10e77af2d91f"))(text "RT"(at 220.98000 54.61000 0)(effects(font(size 1.1 1.1))(justify left))(uuid "276fd4fc-a7cc-453f-9727-9eff0ce5b1db"))(symbol(lib_id "Tech49:R")(at 241.30000 69.85000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "613dd0fc-7cd8-42da-9c77-b64ec3d93b66")(property "Reference" "R13" (at 247.65000 67.31000 0)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 247.65000 72.39000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 241.30000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 241.30000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "c93107d6-c767-4ab9-8382-42701b70fb3e"))(pin "2"(uuid "37625510-fa27-4684-a520-97c84b4ea30f"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R13")(unit 1)))))(symbol(lib_id "Tech49:LED")(at 241.30000 101.60000 90)(unit 1)(in_bom yes)(on_board no)(dnp no)(uuid "24647533-61ff-4d4d-be0e-f28946a16399")(property "Reference" "LED13" (at 233.68000 99.06000 90)(effects(font(size 1.27 1.27))))(property "Value" "YEL" (at 233.68000 104.14000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "" (at 241.30000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 241.30000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "f456fa5d-ba34-4ad1-8963-a58440540057"))(pin "2"(uuid "fcf4cf0a-2163-4076-ad91-164eea543de4"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "LED13")(unit 1)))))(symbol(lib_id "Tech49:Conn_01x02")(at 256.54000 91.44000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "18589285-32c3-4e29-9222-221482b526a5")(property "Reference" "J113" (at 256.54000 86.36000 0)(effects(font(size 1.27 1.27))))(property "Value" "LED13 pads" (at 262.89000 93.98000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Footprint" "Tech49:WirePair" (at 256.54000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 256.54000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "e9865ec3-5c78-4021-ac7b-7fc0eacbc75a"))(pin "2"(uuid "eab4284d-ba1a-4a30-8f5a-0a9b4447421e"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "J113")(unit 1)))))(wire(pts(xy 241.30000 66.04000)(xy 241.30000 44.45000))(stroke(width 0)(type default))(uuid "375e6736-e7cc-4463-a0d8-2ea5d1be2633"))(junction(at 241.30000 44.45000)(diameter 0)(color 0 0 0 0)(uuid "16739dc2-61a5-4a0e-8cc2-84eae505e15e"))(wire(pts(xy 241.30000 73.66000)(xy 241.30000 97.79000))(stroke(width 0)(type default))(uuid "841a1b16-8525-4312-b6fc-b31fbad058e4"))(wire(pts(xy 241.30000 85.09000)(xy 248.92000 85.09000))(stroke(width 0)(type default))(uuid "6dce2b84-9eed-4e28-b915-0b2d6f9441a0"))(wire(pts(xy 248.92000 85.09000)(xy 248.92000 91.44000))(stroke(width 0)(type default))(uuid "2082269b-5f9f-4869-a9fe-8133a6f43809"))(wire(pts(xy 248.92000 91.44000)(xy 251.46000 91.44000))(stroke(width 0)(type default))(uuid "6876e048-8059-421c-9a75-1f88b1b6031e"))(junction(at 241.30000 85.09000)(diameter 0)(color 0 0 0 0)(uuid "939927b9-eca2-4d97-a947-ad191f27eb76"))(wire(pts(xy 241.30000 105.41000)(xy 241.30000 127.00000))(stroke(width 0)(type default))(uuid "0b3e6b1e-7f8e-4fe3-b1ef-f3ffc119fdf7"))(wire(pts(xy 241.30000 114.30000)(xy 250.19000 114.30000))(stroke(width 0)(type default))(uuid "c1317fa0-de9e-4451-b445-fb17d6578afc"))(wire(pts(xy 250.19000 114.30000)(xy 250.19000 93.98000))(stroke(width 0)(type default))(uuid "9fad7c85-7a8e-4e96-aad4-c43980c4b75f"))(wire(pts(xy 250.19000 93.98000)(xy 251.46000 93.98000))(stroke(width 0)(type default))(uuid "e42d17c8-1698-493c-b5e9-65a95692e057"))(junction(at 241.30000 114.30000)(diameter 0)(color 0 0 0 0)(uuid "2889b4c3-8778-4e19-b40e-09f3769f1f47"))(text "RB"(at 246.38000 54.61000 0)(effects(font(size 1.1 1.1))(justify left))(uuid "d52dde59-b0e3-4bb4-94fe-15af20e00769"))(wire(pts(xy 165.10000 127.00000)(xy 241.30000 127.00000))(stroke(width 0)(type default))(uuid "9d87c77b-4cbd-4a0b-999a-1fff3f1d00a8"))(junction(at 190.50000 127.00000)(diameter 0)(color 0 0 0 0)(uuid "2e3e96fe-d61a-4e87-bcc9-18c5f6f8b8aa"))(junction(at 215.90000 127.00000)(diameter 0)(color 0 0 0 0)(uuid "6af911bb-a438-4028-96a5-cd853c3efb86"))(label "MIDDLE_RET"(at 165.10000 127.00000 0)(effects(font(size 1 1))(justify left bottom))(uuid "9f784722-fc6d-4681-a842-7ae637343ba1"))(symbol(lib_id "Tech49:Q_NPN_BEC")(at 213.36000 177.80000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "825cbcc8-6f70-46f5-828f-5ea705de84f6")(property "Reference" "Q2" (at 224.79000 175.26000 0)(effects(font(size 1.27 1.27))))(property "Value" "MMBT3904" (at 224.79000 181.61000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 213.36000 177.80000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 213.36000 177.80000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "6004c8a2-fe14-461c-85d1-50ea8aa5a848"))(pin "2"(uuid "b88925a3-4b5c-459f-b223-b9da7ddcdc1a"))(pin "3"(uuid "a7608396-ca25-4a52-809b-20c8aa617757"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "Q2")(unit 1)))))(symbol(lib_id "Tech49:R")(at 184.15000 177.80000 90)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "29bf73c2-0124-4ca3-8715-53cfbd9393f7")(property "Reference" "R21" (at 184.15000 171.45000 90)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 184.15000 175.26000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 184.15000 177.80000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 184.15000 177.80000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "3987a1ef-746c-4835-9001-2d44f84b4a2d"))(pin "2"(uuid "006f6617-4c51-4b42-bc84-e12e26346e50"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R21")(unit 1)))))(symbol(lib_id "Tech49:R")(at 199.39000 200.66000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "b71c0cad-dafe-41bb-8a52-8e65632200df")(property "Reference" "R25" (at 190.50000 199.39000 0)(effects(font(size 1.27 1.27))))(property "Value" "100k" (at 190.50000 204.47000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 199.39000 200.66000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 199.39000 200.66000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "47a89f60-0f20-42e5-b025-2298cfb20ba1"))(pin "2"(uuid "be8ee0cc-76e5-4a5d-9304-824e2dd0997f"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R25")(unit 1)))))(wire(pts(xy 187.96000 177.80000)(xy 208.28000 177.80000))(stroke(width 0)(type default))(uuid "e055ab8c-dd20-44f7-8895-62c30ef91c83"))(wire(pts(xy 199.39000 177.80000)(xy 199.39000 196.85000))(stroke(width 0)(type default))(uuid "45e0bb9d-daa2-40c9-830d-7af4ca10e0c7"))(junction(at 199.39000 177.80000)(diameter 0)(color 0 0 0 0)(uuid "c14ad896-a08d-4541-bca0-5b10ea395f29"))(wire(pts(xy 199.39000 204.47000)(xy 199.39000 220.98000))(stroke(width 0)(type default))(uuid "a864dfb1-809b-4c4f-a52b-2974d4bbed03"))(junction(at 199.39000 220.98000)(diameter 0)(color 0 0 0 0)(uuid "b98810d5-4e35-467e-a24e-16cb7c4b5a9b"))(wire(pts(xy 215.90000 182.88000)(xy 215.90000 220.98000))(stroke(width 0)(type default))(uuid "32cd785e-da66-4ae7-b1a0-3ca27081a9eb"))(junction(at 215.90000 220.98000)(diameter 0)(color 0 0 0 0)(uuid "bf9157af-684c-41d9-b004-65aced1aa825"))(wire(pts(xy 215.90000 172.72000)(xy 215.90000 127.00000))(stroke(width 0)(type default))(uuid "6594c0bb-8f8e-462d-a215-4637aa1a374c"))(hierarchical_label "MIDDLE"(shape input)(at 147.32000 177.80000 0)(effects(font(size 1.27 1.27))(justify left))(uuid "9cf85536-970e-4dbd-b7f3-c01e1e49fde7"))(wire(pts(xy 147.32000 177.80000)(xy 180.34000 177.80000))(stroke(width 0)(type default))(uuid "64e49a44-f404-40a7-ab19-0c9dac760d1e"))(text "REAR / Q3"(at 285.75000 35.56000 0)(effects(font(size 1.4 1.4))(justify left))(uuid "88b86ed6-c99e-4a95-8fac-4201632fe5b8"))(symbol(lib_id "Tech49:R")(at 285.75000 69.85000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "b2ccbc00-7943-47a1-9cf5-a053633138f1")(property "Reference" "R14" (at 292.10000 67.31000 0)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 292.10000 72.39000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 285.75000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 285.75000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "4dbc9763-ab57-49f3-b119-fc5282ed8a3d"))(pin "2"(uuid "e0cbc30f-0626-4cc0-8811-11b034d9cbe9"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R14")(unit 1)))))(symbol(lib_id "Tech49:LED")(at 285.75000 101.60000 90)(unit 1)(in_bom yes)(on_board no)(dnp no)(uuid "36afab5c-be81-40af-994b-656c390db374")(property "Reference" "LED14" (at 278.13000 99.06000 90)(effects(font(size 1.27 1.27))))(property "Value" "YEL" (at 278.13000 104.14000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "" (at 285.75000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 285.75000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "c4bb512e-42ab-40f7-a4ef-b2105f37868c"))(pin "2"(uuid "f418ed9c-042f-4eae-a711-07044a691e52"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "LED14")(unit 1)))))(symbol(lib_id "Tech49:Conn_01x02")(at 300.99000 91.44000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "c5b17755-5fd6-46bc-a2b4-4a7a8a625cb5")(property "Reference" "J114" (at 300.99000 86.36000 0)(effects(font(size 1.27 1.27))))(property "Value" "LED14 pads" (at 307.34000 93.98000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Footprint" "Tech49:WirePair" (at 300.99000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 300.99000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "f941327a-e0aa-4788-83b3-da071c333491"))(pin "2"(uuid "7d3bd6a9-172a-4f88-8411-5bffa5f3fe02"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "J114")(unit 1)))))(wire(pts(xy 285.75000 66.04000)(xy 285.75000 44.45000))(stroke(width 0)(type default))(uuid "df19f7f7-5bcd-4a09-a9eb-478b9b1c2dee"))(junction(at 285.75000 44.45000)(diameter 0)(color 0 0 0 0)(uuid "3d975905-4d34-4b8f-a37e-e1740f7a04c9"))(wire(pts(xy 285.75000 73.66000)(xy 285.75000 97.79000))(stroke(width 0)(type default))(uuid "266cfabe-eafd-423a-b55f-4b550ad10f8a"))(wire(pts(xy 285.75000 85.09000)(xy 293.37000 85.09000))(stroke(width 0)(type default))(uuid "c491ced5-da33-4a3e-af2f-8d7ac61da34f"))(wire(pts(xy 293.37000 85.09000)(xy 293.37000 91.44000))(stroke(width 0)(type default))(uuid "e553c258-5738-4482-84fc-70a7ae88e1cc"))(wire(pts(xy 293.37000 91.44000)(xy 295.91000 91.44000))(stroke(width 0)(type default))(uuid "c89989cb-b85c-43ee-9c85-d7983a8ea53b"))(junction(at 285.75000 85.09000)(diameter 0)(color 0 0 0 0)(uuid "26e647e4-4f42-42b6-adcc-7864d0af2996"))(wire(pts(xy 285.75000 105.41000)(xy 285.75000 127.00000))(stroke(width 0)(type default))(uuid "e5855ec0-58a8-4626-ab02-7f84ba9239ff"))(wire(pts(xy 285.75000 114.30000)(xy 294.64000 114.30000))(stroke(width 0)(type default))(uuid "f286352b-5a4e-4135-a39f-4f02e4d6c29d"))(wire(pts(xy 294.64000 114.30000)(xy 294.64000 93.98000))(stroke(width 0)(type default))(uuid "311a5aac-a967-4122-900b-11a8f68cd320"))(wire(pts(xy 294.64000 93.98000)(xy 295.91000 93.98000))(stroke(width 0)(type default))(uuid "3f9487b0-5676-4c34-a63c-675dc329fb14"))(junction(at 285.75000 114.30000)(diameter 0)(color 0 0 0 0)(uuid "03129cad-9d86-4fd5-b986-49e5c62d32e0"))(text "LT"(at 290.83000 54.61000 0)(effects(font(size 1.1 1.1))(justify left))(uuid "e003ecb8-0ee1-4fe3-b1ab-0f19a1e14391"))(symbol(lib_id "Tech49:R")(at 311.15000 69.85000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "54afa33a-a48b-4ce2-bad1-521c8a631f15")(property "Reference" "R15" (at 317.50000 67.31000 0)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 317.50000 72.39000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 311.15000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 311.15000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "466412eb-3e6f-41a1-b30d-016a46dc4bf3"))(pin "2"(uuid "0e34ebff-05c8-4e18-8a71-7801f3ddfb4d"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R15")(unit 1)))))(symbol(lib_id "Tech49:LED")(at 311.15000 101.60000 90)(unit 1)(in_bom yes)(on_board no)(dnp no)(uuid "88d1c1bb-a1c5-47e6-854f-7c70389aaf97")(property "Reference" "LED15" (at 303.53000 99.06000 90)(effects(font(size 1.27 1.27))))(property "Value" "YEL" (at 303.53000 104.14000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "" (at 311.15000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 311.15000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "043c685d-f015-4c1f-b873-5b25d946516b"))(pin "2"(uuid "026453e2-fa4f-4e39-ba61-c6106ed5d996"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "LED15")(unit 1)))))(symbol(lib_id "Tech49:Conn_01x02")(at 326.39000 91.44000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "db4dd4fc-b1c6-4fb2-bea6-bcdff8fb822d")(property "Reference" "J115" (at 326.39000 86.36000 0)(effects(font(size 1.27 1.27))))(property "Value" "LED15 pads" (at 332.74000 93.98000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Footprint" "Tech49:WirePair" (at 326.39000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 326.39000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "18e9a5e7-4c9a-4c61-a8f0-6d0b7e1157de"))(pin "2"(uuid "cd9d6cbf-9920-4f46-ab15-946306aa4f52"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "J115")(unit 1)))))(wire(pts(xy 311.15000 66.04000)(xy 311.15000 44.45000))(stroke(width 0)(type default))(uuid "b3f03d93-e7c3-4fa1-886a-aab4dc311a03"))(junction(at 311.15000 44.45000)(diameter 0)(color 0 0 0 0)(uuid "d3ea0b74-8aba-4414-a268-b271cba5acf1"))(wire(pts(xy 311.15000 73.66000)(xy 311.15000 97.79000))(stroke(width 0)(type default))(uuid "e005a132-69dc-4e4c-ba7d-9403a869ea21"))(wire(pts(xy 311.15000 85.09000)(xy 318.77000 85.09000))(stroke(width 0)(type default))(uuid "ca2bd7aa-1357-433c-ab69-acbd1ac9781c"))(wire(pts(xy 318.77000 85.09000)(xy 318.77000 91.44000))(stroke(width 0)(type default))(uuid "59bc7194-6ae4-4614-a203-7fe982031a48"))(wire(pts(xy 318.77000 91.44000)(xy 321.31000 91.44000))(stroke(width 0)(type default))(uuid "b2f0cd3a-e044-4c5f-866d-fe2abff78f79"))(junction(at 311.15000 85.09000)(diameter 0)(color 0 0 0 0)(uuid "dbeeb8e9-f91f-4b8c-9970-5458c4ec1d18"))(wire(pts(xy 311.15000 105.41000)(xy 311.15000 127.00000))(stroke(width 0)(type default))(uuid "894d41db-8fb9-4087-ad08-92daf5d1226e"))(wire(pts(xy 311.15000 114.30000)(xy 320.04000 114.30000))(stroke(width 0)(type default))(uuid "299b33b3-0d10-4654-8f66-0890d8824d70"))(wire(pts(xy 320.04000 114.30000)(xy 320.04000 93.98000))(stroke(width 0)(type default))(uuid "6bfd1e6d-9153-4d52-95e5-fd799a0a4dc1"))(wire(pts(xy 320.04000 93.98000)(xy 321.31000 93.98000))(stroke(width 0)(type default))(uuid "58aa7941-0830-462d-acbc-06ea4a678cb4"))(junction(at 311.15000 114.30000)(diameter 0)(color 0 0 0 0)(uuid "6e3f9840-8738-41cd-82f5-40d651b2cc0a"))(text "LB"(at 316.23000 54.61000 0)(effects(font(size 1.1 1.1))(justify left))(uuid "2cbe0f88-d0c8-4936-afba-88909e198f9a"))(symbol(lib_id "Tech49:R")(at 336.55000 69.85000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "b4242f40-d61b-4975-9176-78a421631f78")(property "Reference" "R16" (at 342.90000 67.31000 0)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 342.90000 72.39000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 336.55000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 336.55000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "c5076d6d-a855-488d-a15b-0aaa8ec62880"))(pin "2"(uuid "f12863d0-d72b-4b67-8c57-e5eca78e2591"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R16")(unit 1)))))(symbol(lib_id "Tech49:LED")(at 336.55000 101.60000 90)(unit 1)(in_bom yes)(on_board no)(dnp no)(uuid "ab3a6c64-3b74-47fc-8a5e-c2aebeaf0df9")(property "Reference" "LED16" (at 328.93000 99.06000 90)(effects(font(size 1.27 1.27))))(property "Value" "YEL" (at 328.93000 104.14000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "" (at 336.55000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 336.55000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "7bc9d295-a294-4366-971e-f814a7572cea"))(pin "2"(uuid "b0584cbd-3516-46a1-a83d-180f26071c3c"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "LED16")(unit 1)))))(symbol(lib_id "Tech49:Conn_01x02")(at 351.79000 91.44000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "55f8672f-79e0-4d54-97be-f04563ad3b7c")(property "Reference" "J116" (at 351.79000 86.36000 0)(effects(font(size 1.27 1.27))))(property "Value" "LED16 pads" (at 358.14000 93.98000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Footprint" "Tech49:WirePair" (at 351.79000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 351.79000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "c7215d21-5a05-49d5-8000-4cb2d84ca74b"))(pin "2"(uuid "e4fc1d14-2c45-43e1-ac9c-bde6f14168c5"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "J116")(unit 1)))))(wire(pts(xy 336.55000 66.04000)(xy 336.55000 44.45000))(stroke(width 0)(type default))(uuid "ba5860c8-8c71-469c-8c81-05008105ca80"))(junction(at 336.55000 44.45000)(diameter 0)(color 0 0 0 0)(uuid "8e4a7dbc-eba6-418c-9a34-8849d7e41783"))(wire(pts(xy 336.55000 73.66000)(xy 336.55000 97.79000))(stroke(width 0)(type default))(uuid "49d73487-d938-4254-b827-fc7185b851a5"))(wire(pts(xy 336.55000 85.09000)(xy 344.17000 85.09000))(stroke(width 0)(type default))(uuid "9c1a0d01-038d-48a1-8566-224efa3d7861"))(wire(pts(xy 344.17000 85.09000)(xy 344.17000 91.44000))(stroke(width 0)(type default))(uuid "6347a399-5b23-4627-8a54-e31727e75196"))(wire(pts(xy 344.17000 91.44000)(xy 346.71000 91.44000))(stroke(width 0)(type default))(uuid "9c681ab8-32c0-4677-b055-d8c6165b509c"))(junction(at 336.55000 85.09000)(diameter 0)(color 0 0 0 0)(uuid "e5fe0c5f-97ba-4b69-9522-0f3922e9609e"))(wire(pts(xy 336.55000 105.41000)(xy 336.55000 127.00000))(stroke(width 0)(type default))(uuid "8cf4f81d-4e2e-46d8-9879-e3203787976f"))(wire(pts(xy 336.55000 114.30000)(xy 345.44000 114.30000))(stroke(width 0)(type default))(uuid "b60b2511-2a43-4161-b7c7-3fc191e4d392"))(wire(pts(xy 345.44000 114.30000)(xy 345.44000 93.98000))(stroke(width 0)(type default))(uuid "6c85e971-b946-432d-bb62-8c89f15161e9"))(wire(pts(xy 345.44000 93.98000)(xy 346.71000 93.98000))(stroke(width 0)(type default))(uuid "103861a6-9a61-4f81-8ec2-7187c4685aef"))(junction(at 336.55000 114.30000)(diameter 0)(color 0 0 0 0)(uuid "ba6eef37-7346-4509-bdcf-c1bd637599f9"))(text "RT"(at 341.63000 54.61000 0)(effects(font(size 1.1 1.1))(justify left))(uuid "41595b15-8aa5-454c-b430-5318343b5183"))(symbol(lib_id "Tech49:R")(at 361.95000 69.85000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "7ac9d71f-7ce0-4657-af21-7d1671c454e2")(property "Reference" "R17" (at 368.30000 67.31000 0)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 368.30000 72.39000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 361.95000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 361.95000 69.85000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "77ff1f07-4f4e-41df-8323-7ba89b9474e9"))(pin "2"(uuid "22f55240-2fbe-4c47-8d9e-fdf21e6c50c4"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R17")(unit 1)))))(symbol(lib_id "Tech49:LED")(at 361.95000 101.60000 90)(unit 1)(in_bom yes)(on_board no)(dnp no)(uuid "e7e7acea-9336-4752-b03e-28bb18f7f9c1")(property "Reference" "LED17" (at 354.33000 99.06000 90)(effects(font(size 1.27 1.27))))(property "Value" "YEL" (at 354.33000 104.14000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "" (at 361.95000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 361.95000 101.60000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "38cd380d-b453-4226-ba23-627fde468abd"))(pin "2"(uuid "28c91275-154a-42a0-b5f0-f3b69359a305"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "LED17")(unit 1)))))(symbol(lib_id "Tech49:Conn_01x02")(at 377.19000 91.44000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "7853d6d9-f783-41ed-9e15-7844fdc48409")(property "Reference" "J117" (at 377.19000 86.36000 0)(effects(font(size 1.27 1.27))))(property "Value" "LED17 pads" (at 383.54000 93.98000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Footprint" "Tech49:WirePair" (at 377.19000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 377.19000 91.44000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "5b7644ba-7100-4f96-935f-32fc3d511f3b"))(pin "2"(uuid "7477832e-a786-494b-8923-aa337e5678f3"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "J117")(unit 1)))))(wire(pts(xy 361.95000 66.04000)(xy 361.95000 44.45000))(stroke(width 0)(type default))(uuid "96e20d96-266d-4d4c-8bc1-cc3f02a11375"))(junction(at 361.95000 44.45000)(diameter 0)(color 0 0 0 0)(uuid "7ea9d595-296c-4b23-b3e6-ad27c908d422"))(wire(pts(xy 361.95000 73.66000)(xy 361.95000 97.79000))(stroke(width 0)(type default))(uuid "c688f5a2-965d-4411-9301-22acd9e959f8"))(wire(pts(xy 361.95000 85.09000)(xy 369.57000 85.09000))(stroke(width 0)(type default))(uuid "bb33be37-de58-44ba-a867-313cd4858e2a"))(wire(pts(xy 369.57000 85.09000)(xy 369.57000 91.44000))(stroke(width 0)(type default))(uuid "440e088d-5d88-48b5-9b9b-846e0d86df70"))(wire(pts(xy 369.57000 91.44000)(xy 372.11000 91.44000))(stroke(width 0)(type default))(uuid "a678406f-bd94-4320-bc73-44c711ea9131"))(junction(at 361.95000 85.09000)(diameter 0)(color 0 0 0 0)(uuid "f0cb47ae-e9bb-4196-8b39-a01d74e40f37"))(wire(pts(xy 361.95000 105.41000)(xy 361.95000 127.00000))(stroke(width 0)(type default))(uuid "ac20b269-ad6c-4cf6-ab2d-986b092570f0"))(wire(pts(xy 361.95000 114.30000)(xy 370.84000 114.30000))(stroke(width 0)(type default))(uuid "cb5ab0f0-bef5-4925-814a-f72f2d648900"))(wire(pts(xy 370.84000 114.30000)(xy 370.84000 93.98000))(stroke(width 0)(type default))(uuid "b9afd438-0242-4b16-9143-86f483c2bf48"))(wire(pts(xy 370.84000 93.98000)(xy 372.11000 93.98000))(stroke(width 0)(type default))(uuid "8475e033-c256-4a5d-8634-6b5330b0b892"))(junction(at 361.95000 114.30000)(diameter 0)(color 0 0 0 0)(uuid "74c7f9dc-e364-4ce9-9dbf-3338808ef611"))(text "RB"(at 367.03000 54.61000 0)(effects(font(size 1.1 1.1))(justify left))(uuid "9a49faf4-20c5-4a5d-8720-2ea004590fc3"))(wire(pts(xy 285.75000 127.00000)(xy 361.95000 127.00000))(stroke(width 0)(type default))(uuid "f1f09ebc-84ee-49da-915d-052592be56db"))(junction(at 311.15000 127.00000)(diameter 0)(color 0 0 0 0)(uuid "4750f8e6-13a6-4211-84ee-ffc4c698fb96"))(junction(at 336.55000 127.00000)(diameter 0)(color 0 0 0 0)(uuid "8cb12411-9a04-4684-863b-0cbb8cba0fe7"))(label "REAR_RET"(at 285.75000 127.00000 0)(effects(font(size 1 1))(justify left bottom))(uuid "b9f9bed2-81f5-4fdb-8584-80ede2d64d69"))(symbol(lib_id "Tech49:Q_NPN_BEC")(at 334.01000 177.80000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "6eb44ecc-bde5-41a8-8535-29af511045aa")(property "Reference" "Q3" (at 345.44000 175.26000 0)(effects(font(size 1.27 1.27))))(property "Value" "MMBT3904" (at 345.44000 181.61000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 334.01000 177.80000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 334.01000 177.80000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "088256f3-a407-43b8-823b-dfddb0739353"))(pin "2"(uuid "f2034d2e-da19-4460-a7ee-b824d2836b0c"))(pin "3"(uuid "66717f16-f265-4024-ba81-1e2ea3d4984c"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "Q3")(unit 1)))))(symbol(lib_id "Tech49:R")(at 304.80000 177.80000 90)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "9b947b45-fbdf-4820-83f2-407122d2c825")(property "Reference" "R22" (at 304.80000 171.45000 90)(effects(font(size 1.27 1.27))))(property "Value" "10k" (at 304.80000 175.26000 90)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 304.80000 177.80000 90)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 304.80000 177.80000 90)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "ab23b987-89b1-4930-828a-d30e96f2cb0c"))(pin "2"(uuid "9f845895-7d7b-4dec-9cfd-104a52589a72"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R22")(unit 1)))))(symbol(lib_id "Tech49:R")(at 320.04000 200.66000 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "d8af2a0e-2e1e-49ff-a3af-bcb25b88f294")(property "Reference" "R26" (at 311.15000 199.39000 0)(effects(font(size 1.27 1.27))))(property "Value" "100k" (at 311.15000 204.47000 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 320.04000 200.66000 0)(effects(font(size 1.27 1.27))(hide yes)))(property "Datasheet" "" (at 320.04000 200.66000 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "8864dfc0-40a6-4fa3-b51e-9a73b029af7f"))(pin "2"(uuid "411a4f3e-6ac8-4a3b-a195-bcf69532f323"))(instances(project "Tech49-TIE-Lighting"(path "/91eddbf4-0572-4873-b560-f8ed8242cf36/7187c000-8114-4833-b166-9b91c40dbafb"(reference "R26")(unit 1)))))(wire(pts(xy 308.61000 177.80000)(xy 328.93000 177.80000))(stroke(width 0)(type default))(uuid "e8fc8dab-cbd1-49e6-8b6e-c002bfb4cd7a"))(wire(pts(xy 320.04000 177.80000)(xy 320.04000 196.85000))(stroke(width 0)(type default))(uuid "bae8e26a-daf1-4706-bf82-149e307f5b9a"))(junction(at 320.04000 177.80000)(diameter 0)(color 0 0 0 0)(uuid "88f40f66-936c-4f43-aa47-12fa00630ef7"))(wire(pts(xy 320.04000 204.47000)(xy 320.04000 220.98000))(stroke(width 0)(type default))(uuid "0b5243aa-19fd-4659-98b8-c41c5c0ad595"))(junction(at 320.04000 220.98000)(diameter 0)(color 0 0 0 0)(uuid "431fa1a2-6ee3-4833-9516-963ba70a4b98"))(wire(pts(xy 336.55000 182.88000)(xy 336.55000 220.98000))(stroke(width 0)(type default))(uuid "04461f84-17b8-4b01-ac6e-9a9019a5248f"))(junction(at 336.55000 220.98000)(diameter 0)(color 0 0 0 0)(uuid "0230cff2-3d15-466e-93a7-958309e07e67"))(wire(pts(xy 336.55000 172.72000)(xy 336.55000 127.00000))(stroke(width 0)(type default))(uuid "0d277ab6-8953-4325-9c5d-1d840328c0c2"))(hierarchical_label "REAR"(shape input)(at 267.97000 177.80000 0)(effects(font(size 1.27 1.27))(justify left))(uuid "c7bffc00-22b1-4f64-b014-c7abd3d504e6"))(wire(pts(xy 267.97000 177.80000)(xy 300.99000 177.80000))(stroke(width 0)(type default))(uuid "dd55d0c3-92b8-4460-ada4-7cca84c82e84"))(text "LEDs mount offboard. Each J10x/J11x pair: pin 1 anode, pin 2 cathode return."(at 19.05000 241.30000 0)(effects(font(size 1.2 1.2))(justify left))(uuid "822a43f1-c6dd-45ad-bed0-4181dfb37945"))(text "LT / LB / RT / RB = left top / left bottom / right top / right bottom."(at 19.05000 250.19000 0)(effects(font(size 1.2 1.2))(justify left))(uuid "c7e30290-8598-405d-8eda-3220d95afb1c"))(text "Only one four-LED stage ON at a time. Values are starting points for bench brightness tests."(at 19.05000 259.08000 0)(effects(font(size 1.2 1.2))(justify left))(uuid "7c42c09a-3355-4f20-8c4e-7bd936a132d0")))
